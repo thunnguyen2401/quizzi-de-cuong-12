@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quizizz Đề Cương Ôn Tập Lớp 12 — Hóa • Sử • Vật Lí • Địa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="btn-home" class="brand" title="Về trang chủ">
+        <span class="brand-badge">Q</span>
+        <span class="brand-text">Quizizz <small>Đề Cương 12</small></span>
+      </button>
+    </div>
+    <div class="topbar-right">
+      <button id="btn-wrong-bank" class="pill-btn hidden" title="Ôn lại các câu đã làm sai">
+        <span>🎯 Câu sai (<b id="wrong-bank-count">0</b>)</span>
+      </button>
+      <button id="btn-sound" class="icon-btn" title="Bật / tắt âm thanh" aria-label="Âm thanh">🔊</button>
+    </div>
+  </header>
+
+  <main id="app" class="container">
+    <!-- ==================== VIEW 1: HOME / HUB ==================== -->
+    <section id="view-home" class="view active">
+      <div class="hero">
+        <div class="hero-tag">✨ 278 Câu Hỏi Đề Cương Lớp 12 • Đầy Đủ Bảng Biểu & Đồ Thị</div>
+        <h1>Ôn Thi Cực Cháy Theo Phong Cách <span class="gradient-text">Quizizz</span></h1>
+        <p class="hero-sub">
+          Tổng hợp đầy đủ 4 môn <b>Hóa học</b>, <b>Lịch sử</b>, <b>Vật lí</b>, <b>Địa lí</b> gồm Trắc nghiệm, Đúng/Sai và Trả lời ngắn kèm lời giải chi tiết.
+        </p>
+        <div class="hero-actions">
+          <button id="btn-all-quiz" class="btn btn-primary btn-lg">🚀 Thi Tổng Hợp 4 Môn (278 câu)</button>
+          <button id="btn-study-all" class="btn btn-ghost btn-lg">📖 Chế Độ Xem Đề & Đáp Án Đỏ</button>
+        </div>
+      </div>
+
+      <div class="section-label">Chọn môn học để bắt đầu</div>
+      <div id="subject-grid" class="subject-grid"></div>
+    </section>
+
+    <!-- ==================== VIEW 2: SUBJECT CONFIG ==================== -->
+    <section id="view-config" class="view">
+      <div class="config-card">
+        <div class="config-header">
+          <button id="btn-config-back" class="btn btn-ghost btn-sm">← Quay lại</button>
+          <div id="config-subject-badge" class="subject-pill"></div>
+        </div>
+
+        <h2 id="config-title" class="config-title"></h2>
+        <p id="config-desc" class="config-desc"></p>
+
+        <div class="config-grid">
+          <div class="config-group">
+            <label for="filter-section">📂 Chương / Bài / Đề</label>
+            <select id="filter-section" class="select-input"></select>
+          </div>
+
+          <div class="config-group">
+            <label for="filter-type">📝 Dạng câu hỏi</label>
+            <select id="filter-type" class="select-input">
+              <option value="all">Tất cả các dạng</option>
+              <option value="mcq">Trắc nghiệm nhiều lựa chọn (A/B/C/D)</option>
+              <option value="tf">Trắc nghiệm Đúng / Sai (4 ý)</option>
+              <option value="short">Trả lời ngắn / Tính toán</option>
+            </select>
+          </div>
+
+          <div class="config-group">
+            <label for="filter-count">🔢 Số lượng câu hỏi</label>
+            <select id="filter-count" class="select-input">
+              <option value="all">Toàn bộ câu phù hợp</option>
+              <option value="10">10 câu nhanh</option>
+              <option value="20">20 câu tiêu chuẩn</option>
+              <option value="30">30 câu nâng cao</option>
+              <option value="50">50 câu marathon</option>
+            </select>
+          </div>
+
+          <div class="config-group">
+            <label>⚙️ Tùy chọn luyện tập</label>
+            <div class="toggle-list">
+              <label class="toggle-item">
+                <input type="checkbox" id="opt-shuffle-q" checked />
+                <span>Trộn thứ tự câu hỏi</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" id="opt-shuffle-opt" />
+                <span>Trộn thứ tự đáp án A/B/C/D</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" id="opt-timer" checked />
+                <span>Bật đồng hồ tính điểm tốc độ (Quizizz)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="config-summary">
+          Tìm thấy <b id="config-match-count">0</b> câu hỏi phù hợp.
+        </div>
+
+        <div class="config-actions">
+          <button id="btn-start-quiz" class="btn btn-primary btn-lg">▶ Bắt Đầu Làm Bài</button>
+          <button id="btn-open-study" class="btn btn-secondary btn-lg">📖 Xem Đề & Đáp Án Đỏ</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: QUIZ PLAYER ==================== -->
+    <section id="view-quiz" class="view">
+      <!-- HUD Bar -->
+      <div class="quiz-hud">
+        <div class="hud-left">
+          <button id="btn-quit-quiz" class="btn btn-ghost btn-sm">✕ Thoát</button>
+          <span id="hud-progress" class="hud-chip">1 / 20</span>
+          <span id="hud-section" class="hud-section-tag"></span>
+        </div>
+        <div class="hud-right">
+          <div class="hud-stat streak-stat" id="hud-streak-box" title="Chuỗi trả lời đúng liên tiếp">
+            🔥 <span id="hud-streak">0</span>
+          </div>
+          <div class="hud-stat score-stat" title="Điểm số">
+            ⭐ <span id="hud-score">0</span>
+          </div>
+          <div class="hud-stat timer-stat" id="hud-timer-box" title="Thời gian">
+            ⏱ <span id="hud-timer">00:00</span>
+          </div>
+          <button id="btn-toggle-nav" class="btn btn-ghost btn-sm" title="Mở danh sách câu hỏi">☰ Danh sách</button>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <!-- Question Stage -->
+      <div class="quiz-stage">
+        <div id="question-card" class="question-card">
+          <div class="q-meta">
+            <span id="q-badge-type" class="q-badge">Trắc nghiệm</span>
+            <span id="q-num-label" class="q-num">Câu 1</span>
+          </div>
+
+          <div id="q-stem" class="q-stem"></div>
+          <blockquote id="q-quote" class="q-quote hidden"></blockquote>
+          <div id="q-source" class="q-source hidden"></div>
+
+          <div id="q-image-wrap" class="q-image-wrap hidden">
+            <img id="q-image" src="" alt="Hình minh họa câu hỏi" />
+            <span class="img-hint">🔍 Nhấn vào ảnh để phóng to</span>
+          </div>
+
+          <div id="q-table-wrap" class="q-table-wrap hidden"></div>
+          <div id="q-note" class="q-note hidden"></div>
+
+          <!-- Interactive Answer Zone -->
+          <div id="answer-zone" class="answer-zone"></div>
+
+          <!-- Feedback & Solution Banner -->
+          <div id="feedback-box" class="feedback-box hidden">
+            <div class="feedback-head">
+              <span id="feedback-title"></span>
+              <span id="feedback-points"></span>
+            </div>
+            <div id="feedback-solution" class="feedback-solution"></div>
+          </div>
+
+          <!-- Footer Controls -->
+          <div class="quiz-footer">
+            <button id="btn-prev-q" class="btn btn-ghost">← Câu trước</button>
+            <div class="quiz-footer-center">
+              <span class="kbd-hint" id="kbd-hint">Phím tắt: 1-4 chọn đáp án • Enter sang câu tiếp</span>
+            </div>
+            <button id="btn-next-q" class="btn btn-primary">Câu tiếp →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: RESULTS ==================== -->
+    <section id="view-result" class="view">
+      <div class="result-card">
+        <div class="result-hero">
+          <div id="result-emoji" class="result-emoji">🏆</div>
+          <h2 id="result-title">Hoàn thành xuất sắc!</h2>
+          <p id="result-subtitle" class="result-subtitle"></p>
+        </div>
+
+        <div class="result-stats">
+          <div class="stat-box">
+            <div class="stat-val" id="res-accuracy">0%</div>
+            <div class="stat-lbl">Độ chính xác</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="res-correct">0/0</div>
+            <div class="stat-lbl">Câu đúng</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="res-score">0</div>
+            <div class="stat-lbl">Tổng điểm</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="res-streak">0</div>
+            <div class="stat-lbl">Streak cao nhất</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="res-time">00:00</div>
+            <div class="stat-lbl">Thời gian</div>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <button id="btn-retry-wrong" class="btn btn-warning btn-lg hidden">🎯 Làm Lại Các Câu Sai</button>
+          <button id="btn-retry-all" class="btn btn-primary btn-lg">🔄 Chơi Lại</button>
+          <button id="btn-result-home" class="btn btn-ghost btn-lg">🏠 Về Trang Chủ</button>
+        </div>
+
+        <div class="review-header">
+          <h3>Chi tiết bài làm</h3>
+          <div class="review-filters">
+            <button class="chip-filter active" data-filter="all">Tất cả</button>
+            <button class="chip-filter" data-filter="wrong">Chỉ câu sai</button>
+            <button class="chip-filter" data-filter="correct">Câu đúng</button>
+          </div>
+        </div>
+        <div id="review-list" class="review-list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: STUDY SHEET (XEM ĐỀ & ĐÁP ÁN ĐỎ) ==================== -->
+    <section id="view-study" class="view">
+      <div class="study-toolbar">
+        <button id="btn-study-back" class="btn btn-ghost btn-sm">← Quay lại</button>
+        <h2 id="study-title">Xem Đề & Đáp Án Đỏ</h2>
+        <div class="study-controls">
+          <input type="search" id="study-search" class="text-input" placeholder="🔍 Tìm từ khóa câu hỏi..." />
+          <select id="study-subject-select" class="select-input compact"></select>
+          <label class="toggle-item compact">
+            <input type="checkbox" id="study-hide-ans" />
+            <span>Ẩn đáp án (tự nhẩm)</span>
+          </label>
+        </div>
+      </div>
+      <div id="study-list" class="study-list"></div>
+    </section>
+  </main>
+
+  <!-- Question Navigator Drawer -->
+  <div id="nav-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3>Danh sách câu hỏi</h3>
+        <button id="btn-close-nav" class="icon-btn">✕</button>
+      </div>
+      <div class="nav-legend">
+        <span><i class="dot dot-current"></i> Đang làm</span>
+        <span><i class="dot dot-correct"></i> Đúng</span>
+        <span><i class="dot dot-wrong"></i> Sai</span>
+        <span><i class="dot dot-unanswered"></i> Chưa làm</span>
+      </div>
+      <div id="nav-grid" class="nav-grid"></div>
+      <div class="modal-footer">
+        <button id="btn-finish-early" class="btn btn-primary">🏁 Nộp bài & Xem kết quả</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Zoom Lightbox -->
+  <div id="lightbox" class="lightbox hidden">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Đóng">✕</button>
+    <img id="lightbox-img" src="" alt="Phóng to hình ảnh" />
+  </div>
+
+  <!-- Score Popup Toast -->
+  <div id="score-toast" class="score-toast hidden"></div>
+
+  <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+
+  <script src="data/questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
