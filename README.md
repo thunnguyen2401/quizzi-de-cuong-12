@@ -1,6 +1,6 @@
 # Quizizz Đề Cương Ôn Tập Lớp 12
 
-Trang web luyện đề tương tác theo phong cách **Quizizz**, tổng hợp đầy đủ **322 câu hỏi** từ 5 bộ đề cương ôn tập lớp 12:
+Trang web luyện đề tương tác theo phong cách **Quizizz**, tổng hợp đầy đủ **400 câu hỏi** từ 6 bộ đề cương ôn tập lớp 12:
 
 | Môn học | Tổng số câu | Trắc nghiệm | Đúng/Sai (4 ý) | Trả lời ngắn | Bảng biểu & Hình ảnh |
 |---|---:|---:|---:|---:|---|
@@ -9,6 +9,7 @@ Trang web luyện đề tương tác theo phong cách **Quizizz**, tổng hợp 
 | ⚡ **Vật lí 12** | 85 | 56 | 13 | 16 | 3 bảng số liệu + 11 đồ thị/hình vẽ thí nghiệm |
 | 🌍 **Địa lí 12** | 56 | 40 | 6 | 10 | 10 bảng số liệu + 2 biểu đồ gốc |
 | 🧬 **Sinh học 12** | 44 | 31 | 5 | 8 | Đầy đủ đáp án & lời giải chi tiết |
+| 🇬🇧 **Tiếng Anh 12** | 78 | 78 | 0 | 0 | 7 dạng bài kèm đầy đủ đoạn văn đọc điền & đọc hiểu |
 
 ## Tính năng nổi bật
 - **Chế độ Quizizz:** 4 ô đáp án màu đặc trưng, tính điểm tốc độ, chuỗi Streak 🔥, hiệu ứng âm thanh (Web Audio API) & pháo giấy.

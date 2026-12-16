@@ -1,6 +1,6 @@
 {
   "title": "Đề Cương Ôn Tập Lớp 12 — Quizizz",
-  "totalQuestions": 322,
+  "totalQuestions": 400,
   "subjects": [
     {
       "id": "hoa",
@@ -3369,7 +3369,7 @@
             {
               "label": "a)",
               "text": "Mở cửa để không khí đối lưu với bên ngoài, từ đó làm giảm nội năng của không khí trong phòng và nhiệt độ phòng giảm xuống.",
-              "answer": false
+              "answer": true
             },
             {
               "label": "b)",
@@ -5407,6 +5407,1188 @@
           "stem": "Loại đột biến điểm thay thế một cặp A - T bằng một cặp G - C xảy ra làm tăng bao nhiêu liên kết hydrogen của gene?",
           "answer": "1",
           "solution": "Cặp A – T có 2 liên kết hydrogen, cặp G – C có 3 liên kết hydrogen ⇒ thay 1 cặp A – T bằng 1 cặp G – C làm tăng 1 liên kết hydrogen."
+        }
+      ]
+    },
+    {
+      "id": "anh",
+      "name": "Tiếng Anh 12",
+      "shortName": "Tiếng Anh",
+      "icon": "🇬🇧",
+      "color": "#f59e0b",
+      "gradient": "linear-gradient(135deg, #d97706 0%, #f59e0b 100%)",
+      "description": "78 câu ôn tập HK I (7 dạng bài): Sắp xếp hội thoại/thư/đoạn văn, Đọc điền & Đọc hiểu",
+      "sections": [
+        "DẠNG 1: SẮP XẾP HỘI THOẠI",
+        "DẠNG 2: SẮP XẾP BỨC THƯ",
+        "DẠNG 3: SẮP XẾP ĐOẠN VĂN",
+        "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+        "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+        "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+        "DẠNG 7: ĐỌC HIỂU (10 CÂU)"
+      ],
+      "questions": [
+        {
+          "id": "anh-1",
+          "num": "Question 1",
+          "section": "DẠNG 1: SẮP XẾP HỘI THOẠI",
+          "type": "mcq",
+          "stem": "Life stories we admire\na. Lisa: I agree. His life teaches us the importance of forgiveness and standing up for justice.\nb. Lisa: I recently watched a documentary about Nelson Mandela and his fight against racial discrimination.\nc. John: His courage and commitment to equality made him an influential leader in modern history.",
+          "options": [
+            "c – b – a",
+            "b – c – a",
+            "b – a – c",
+            "a – c – b"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "anh-2",
+          "num": "Question 2",
+          "section": "DẠNG 1: SẮP XẾP HỘI THOẠI",
+          "type": "mcq",
+          "stem": "The world of work\na. Mark: What skills do you think are most important for working in the hospitality industry?\nb. Anna: I think good communication, teamwork and problem-solving skills are essential for providing excellent service.\nc. Anna: I'm preparing my CV to apply for a summer internship at an international hotel.",
+          "options": [
+            "c – a – b",
+            "b – c – a",
+            "b – a – c",
+            "a – c – b"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "anh-3",
+          "num": "Question 3",
+          "section": "DẠNG 1: SẮP XẾP HỘI THOẠI",
+          "type": "mcq",
+          "stem": "A multicultural world\na. Linh: I tried tteokbokki and hotteok. The food was delicious, and I even made some Korean friends.\nb. Alex: That sounds fun! Did you try any Korean dishes?\nc. Alex: I saw a video of a Korean food festival in Hanoi. The atmosphere looked amazing!\nd. Linh: I went there last weekend! There were food stalls, art performances and lots of visitors.\ne. Alex: What a great experience! Events like that make learning about other cultures more enjoyable.",
+          "options": [
+            "d – e – c – b – a",
+            "c – a – e – d – b",
+            "c – d – b – a – e",
+            "e – a – c – d – b"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "anh-4",
+          "num": "Question 4",
+          "section": "DẠNG 1: SẮP XẾP HỘI THOẠI",
+          "type": "mcq",
+          "stem": "Urbanisation\na. Trang: I would, but the nearest station is quite far from my house.\nb. Trang: I spent nearly an hour getting to school this morning because of the traffic.\nc. Kien: Maybe you could take a bus to the station and continue your journey by metro.\nd. Trang: That's worth trying! It could save time and help reduce traffic congestion.\ne. Kien: Rush-hour traffic is getting worse in our city. Have you ever considered taking the metro?",
+          "options": [
+            "d – e – c – b – a",
+            "a – e – b – c – d",
+            "c – b – a – d – e",
+            "b – e – a – c – d"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "anh-5",
+          "num": "Question 5",
+          "section": "DẠNG 2: SẮP XẾP BỨC THƯ",
+          "type": "mcq",
+          "stem": "Green living\nDear Sir/Madam,\na. First, we should plant more trees, which could help absorb air pollutants and improve air quality.\nb. Second, we can encourage residents to use buses, thereby reducing vehicle emissions.\nc. I am writing to propose some solutions to the problem of air pollution in our town.\nd. Finally, it is important to encourage the use of solar power for public buildings and homes.\ne. I believe that by taking these steps, we can create a healthier environment for all residents.\nYours faithfully,",
+          "options": [
+            "c – a – b – d – e",
+            "c – a – b – e – d",
+            "c – a – d – e – b",
+            "c – e – a – d – b"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "anh-6",
+          "num": "Question 6",
+          "section": "DẠNG 2: SẮP XẾP BỨC THƯ",
+          "type": "mcq",
+          "stem": "A multicultural world\nHi Anna,\na. I've been reading them over the past few days, and they're honestly so inspiring.\nb. One of my favorite websites is the one about traditional festivals around the world.\nc. Thanks so much for recommending the culture websites!\nd. Maybe we could share our favorite posts sometime soon? I'd love to hear which ones you like most!\ne. Another website I particularly enjoyed was the one about travel, which introduced me to some beautiful places I'd never heard of before.\nWrite back soon, Henry",
+          "options": [
+            "b – e – a – d – c",
+            "c – a – b – e – d",
+            "c – a – e – d – b",
+            "b – a – c – d – e"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "anh-7",
+          "num": "Question 7",
+          "section": "DẠNG 3: SẮP XẾP ĐOẠN VĂN",
+          "type": "mcq",
+          "stem": "Urbanisation\na. This rapid population growth can put considerable pressure on housing, transport systems and public services.\nb. To address these problems, governments need to improve public transport and develop affordable housing.\nc. Urbanisation has brought significant changes to people's lives in many developing countries.\nd. Consequently, cities become overcrowded, with increasing traffic congestion and higher living costs.\ne. Many people move from rural areas to cities because they hope to find better jobs and living conditions.",
+          "options": [
+            "c – d – e – a – b",
+            "e – c – d – a – b",
+            "c – e – a – d – b",
+            "c – e – d – b – a"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "anh-8",
+          "num": "Question 8",
+          "section": "DẠNG 3: SẮP XẾP ĐOẠN VĂN",
+          "type": "mcq",
+          "stem": "The world of work\na. Moreover, taking part in internships allows young people to gain practical experience before entering the job market.\nb. Together, these experiences can help students make more informed decisions about their future careers.\nc. Preparing for a future career should begin while students are still at school.\nd. One useful way to do this is to explore different occupations through career talks and school activities.\ne. Students should also develop essential skills such as communication, teamwork and problem-solving.",
+          "options": [
+            "c – e – d – a – b",
+            "d – c – e – a – b",
+            "c – d – a – b – e",
+            "c – d – e – a – b"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "anh-9",
+          "num": "Question 1",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (1):",
+          "options": [
+            "explore",
+            "explored",
+            "exploring",
+            "to explore"
+          ],
+          "correctIndex": 2,
+          "quote": "❶ INTERNATIONAL CULTURAL FESTIVAL\nAre you interested in (1) ______ different cultures and discovering how people around the world celebrate their traditions? Join our International Cultural Festival, where you can explore the richness of cultural (2) ______.\nFESTIVAL HIGHLIGHTS\n• Admire traditional (3) ______ worn by people from different countries and discover their cultural meanings.\n• Explore a wide range of international cuisines and (4) ______ the stories behind tradition dishes.\n• Take part in traditional games with other participants.\n• Enjoy traditional music, folk dances and exciting (5) ______ that reflect global cultural diversity.\n• Meet international students, share experiences and discover what makes each culture unique.\nCome and celebrate the beauty of cultural diversity with us!\n(6) ______ you learn about other cultures, the more open-minded you become."
+        },
+        {
+          "id": "anh-10",
+          "num": "Question 2",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (2):",
+          "options": [
+            "shock",
+            "trends",
+            "issues",
+            "diversity"
+          ],
+          "correctIndex": 3,
+          "quote": "❶ INTERNATIONAL CULTURAL FESTIVAL\nAre you interested in (1) ______ different cultures and discovering how people around the world celebrate their traditions? Join our International Cultural Festival, where you can explore the richness of cultural (2) ______.\nFESTIVAL HIGHLIGHTS\n• Admire traditional (3) ______ worn by people from different countries and discover their cultural meanings.\n• Explore a wide range of international cuisines and (4) ______ the stories behind tradition dishes.\n• Take part in traditional games with other participants.\n• Enjoy traditional music, folk dances and exciting (5) ______ that reflect global cultural diversity.\n• Meet international students, share experiences and discover what makes each culture unique.\nCome and celebrate the beauty of cultural diversity with us!\n(6) ______ you learn about other cultures, the more open-minded you become."
+        },
+        {
+          "id": "anh-11",
+          "num": "Question 3",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (3):",
+          "options": [
+            "cuisines",
+            "costumes",
+            "lifestyles",
+            "customs"
+          ],
+          "correctIndex": 1,
+          "quote": "❶ INTERNATIONAL CULTURAL FESTIVAL\nAre you interested in (1) ______ different cultures and discovering how people around the world celebrate their traditions? Join our International Cultural Festival, where you can explore the richness of cultural (2) ______.\nFESTIVAL HIGHLIGHTS\n• Admire traditional (3) ______ worn by people from different countries and discover their cultural meanings.\n• Explore a wide range of international cuisines and (4) ______ the stories behind tradition dishes.\n• Take part in traditional games with other participants.\n• Enjoy traditional music, folk dances and exciting (5) ______ that reflect global cultural diversity.\n• Meet international students, share experiences and discover what makes each culture unique.\nCome and celebrate the beauty of cultural diversity with us!\n(6) ______ you learn about other cultures, the more open-minded you become."
+        },
+        {
+          "id": "anh-12",
+          "num": "Question 4",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (4):",
+          "options": [
+            "give up",
+            "apply for",
+            "agree on",
+            "learn about"
+          ],
+          "correctIndex": 3,
+          "quote": "❶ INTERNATIONAL CULTURAL FESTIVAL\nAre you interested in (1) ______ different cultures and discovering how people around the world celebrate their traditions? Join our International Cultural Festival, where you can explore the richness of cultural (2) ______.\nFESTIVAL HIGHLIGHTS\n• Admire traditional (3) ______ worn by people from different countries and discover their cultural meanings.\n• Explore a wide range of international cuisines and (4) ______ the stories behind tradition dishes.\n• Take part in traditional games with other participants.\n• Enjoy traditional music, folk dances and exciting (5) ______ that reflect global cultural diversity.\n• Meet international students, share experiences and discover what makes each culture unique.\nCome and celebrate the beauty of cultural diversity with us!\n(6) ______ you learn about other cultures, the more open-minded you become."
+        },
+        {
+          "id": "anh-13",
+          "num": "Question 5",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (5):",
+          "options": [
+            "performances",
+            "perform",
+            "performers",
+            "performing"
+          ],
+          "correctIndex": 0,
+          "quote": "❶ INTERNATIONAL CULTURAL FESTIVAL\nAre you interested in (1) ______ different cultures and discovering how people around the world celebrate their traditions? Join our International Cultural Festival, where you can explore the richness of cultural (2) ______.\nFESTIVAL HIGHLIGHTS\n• Admire traditional (3) ______ worn by people from different countries and discover their cultural meanings.\n• Explore a wide range of international cuisines and (4) ______ the stories behind tradition dishes.\n• Take part in traditional games with other participants.\n• Enjoy traditional music, folk dances and exciting (5) ______ that reflect global cultural diversity.\n• Meet international students, share experiences and discover what makes each culture unique.\nCome and celebrate the beauty of cultural diversity with us!\n(6) ______ you learn about other cultures, the more open-minded you become."
+        },
+        {
+          "id": "anh-14",
+          "num": "Question 6",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (6):",
+          "options": [
+            "The most",
+            "The more",
+            "The less",
+            "More"
+          ],
+          "correctIndex": 1,
+          "quote": "❶ INTERNATIONAL CULTURAL FESTIVAL\nAre you interested in (1) ______ different cultures and discovering how people around the world celebrate their traditions? Join our International Cultural Festival, where you can explore the richness of cultural (2) ______.\nFESTIVAL HIGHLIGHTS\n• Admire traditional (3) ______ worn by people from different countries and discover their cultural meanings.\n• Explore a wide range of international cuisines and (4) ______ the stories behind tradition dishes.\n• Take part in traditional games with other participants.\n• Enjoy traditional music, folk dances and exciting (5) ______ that reflect global cultural diversity.\n• Meet international students, share experiences and discover what makes each culture unique.\nCome and celebrate the beauty of cultural diversity with us!\n(6) ______ you learn about other cultures, the more open-minded you become."
+        },
+        {
+          "id": "anh-15",
+          "num": "Question 1",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (1):",
+          "options": [
+            "rural",
+            "colonial",
+            "coastal",
+            "natural"
+          ],
+          "correctIndex": 1,
+          "quote": "❷ “HANOI – THEN AND NOW” PHOTO EXHIBITION\nCome and discover the remarkable transformation of Hanoi through photographs of the past and present!\nEXHIBITION HIGHLIGHTS:\n• Admire old photographs of the capital's Old Quarter with its narrow streets, traditional houses and beautiful French (1) ______ buildings.\n• Learn how shops on each old street once (2) ______ a particular trade or craft.\n• Compare how local (3) ______ travelled around Hanoi in the past and how people get around today.\n• View images of modern Hanoi with its high-rise buildings, wider roads and improved transport infrastructure.\n• Trace the gradual (4) ______ of Hanoi, from a small city to a large urban centre.\nThe more you explore the exhibition, the (5) ______ you will discover about Hanoi's history and development.\nDon't miss the chance (6) ______ how Hanoi has changed through the years!"
+        },
+        {
+          "id": "anh-16",
+          "num": "Question 2",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (2):",
+          "options": [
+            "focused on",
+            "cared about",
+            "responded to",
+            "prepared for"
+          ],
+          "correctIndex": 0,
+          "quote": "❷ “HANOI – THEN AND NOW” PHOTO EXHIBITION\nCome and discover the remarkable transformation of Hanoi through photographs of the past and present!\nEXHIBITION HIGHLIGHTS:\n• Admire old photographs of the capital's Old Quarter with its narrow streets, traditional houses and beautiful French (1) ______ buildings.\n• Learn how shops on each old street once (2) ______ a particular trade or craft.\n• Compare how local (3) ______ travelled around Hanoi in the past and how people get around today.\n• View images of modern Hanoi with its high-rise buildings, wider roads and improved transport infrastructure.\n• Trace the gradual (4) ______ of Hanoi, from a small city to a large urban centre.\nThe more you explore the exhibition, the (5) ______ you will discover about Hanoi's history and development.\nDon't miss the chance (6) ______ how Hanoi has changed through the years!"
+        },
+        {
+          "id": "anh-17",
+          "num": "Question 3",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (3):",
+          "options": [
+            "tourists",
+            "foreigners",
+            "residents",
+            "visitors"
+          ],
+          "correctIndex": 2,
+          "quote": "❷ “HANOI – THEN AND NOW” PHOTO EXHIBITION\nCome and discover the remarkable transformation of Hanoi through photographs of the past and present!\nEXHIBITION HIGHLIGHTS:\n• Admire old photographs of the capital's Old Quarter with its narrow streets, traditional houses and beautiful French (1) ______ buildings.\n• Learn how shops on each old street once (2) ______ a particular trade or craft.\n• Compare how local (3) ______ travelled around Hanoi in the past and how people get around today.\n• View images of modern Hanoi with its high-rise buildings, wider roads and improved transport infrastructure.\n• Trace the gradual (4) ______ of Hanoi, from a small city to a large urban centre.\nThe more you explore the exhibition, the (5) ______ you will discover about Hanoi's history and development.\nDon't miss the chance (6) ______ how Hanoi has changed through the years!"
+        },
+        {
+          "id": "anh-18",
+          "num": "Question 4",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (4):",
+          "options": [
+            "expand",
+            "expanded",
+            "expansion",
+            "expanding"
+          ],
+          "correctIndex": 2,
+          "quote": "❷ “HANOI – THEN AND NOW” PHOTO EXHIBITION\nCome and discover the remarkable transformation of Hanoi through photographs of the past and present!\nEXHIBITION HIGHLIGHTS:\n• Admire old photographs of the capital's Old Quarter with its narrow streets, traditional houses and beautiful French (1) ______ buildings.\n• Learn how shops on each old street once (2) ______ a particular trade or craft.\n• Compare how local (3) ______ travelled around Hanoi in the past and how people get around today.\n• View images of modern Hanoi with its high-rise buildings, wider roads and improved transport infrastructure.\n• Trace the gradual (4) ______ of Hanoi, from a small city to a large urban centre.\nThe more you explore the exhibition, the (5) ______ you will discover about Hanoi's history and development.\nDon't miss the chance (6) ______ how Hanoi has changed through the years!"
+        },
+        {
+          "id": "anh-19",
+          "num": "Question 5",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (5):",
+          "options": [
+            "less",
+            "fewer",
+            "most",
+            "more"
+          ],
+          "correctIndex": 3,
+          "quote": "❷ “HANOI – THEN AND NOW” PHOTO EXHIBITION\nCome and discover the remarkable transformation of Hanoi through photographs of the past and present!\nEXHIBITION HIGHLIGHTS:\n• Admire old photographs of the capital's Old Quarter with its narrow streets, traditional houses and beautiful French (1) ______ buildings.\n• Learn how shops on each old street once (2) ______ a particular trade or craft.\n• Compare how local (3) ______ travelled around Hanoi in the past and how people get around today.\n• View images of modern Hanoi with its high-rise buildings, wider roads and improved transport infrastructure.\n• Trace the gradual (4) ______ of Hanoi, from a small city to a large urban centre.\nThe more you explore the exhibition, the (5) ______ you will discover about Hanoi's history and development.\nDon't miss the chance (6) ______ how Hanoi has changed through the years!"
+        },
+        {
+          "id": "anh-20",
+          "num": "Question 6",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (6):",
+          "options": [
+            "to discover",
+            "discovering",
+            "discovered",
+            "discover"
+          ],
+          "correctIndex": 0,
+          "quote": "❷ “HANOI – THEN AND NOW” PHOTO EXHIBITION\nCome and discover the remarkable transformation of Hanoi through photographs of the past and present!\nEXHIBITION HIGHLIGHTS:\n• Admire old photographs of the capital's Old Quarter with its narrow streets, traditional houses and beautiful French (1) ______ buildings.\n• Learn how shops on each old street once (2) ______ a particular trade or craft.\n• Compare how local (3) ______ travelled around Hanoi in the past and how people get around today.\n• View images of modern Hanoi with its high-rise buildings, wider roads and improved transport infrastructure.\n• Trace the gradual (4) ______ of Hanoi, from a small city to a large urban centre.\nThe more you explore the exhibition, the (5) ______ you will discover about Hanoi's history and development.\nDon't miss the chance (6) ______ how Hanoi has changed through the years!"
+        },
+        {
+          "id": "anh-21",
+          "num": "Question 1",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (1):",
+          "options": [
+            "diverse",
+            "ancient",
+            "local",
+            "unique"
+          ],
+          "correctIndex": 0,
+          "quote": "❶ EXPLORE THE WORLD WITH “CULTURE CONNECT”!\nPlanning your next trip abroad? Want to discover local traditions and avoid cultural misunderstandings? Meet Culture Connect, a smart travel app designed to make every journey more meaningful!\nWith Culture Connect, you can explore (1) ______ traditions, festivals and customs from different countries. The app provides (2) ______ easy-to-follow guide to local etiquette, including greetings, dining habits and appropriate ways to show respect.\nIts (3) ______ allows you to discover cultural information based on your travel destination. You can also (4) ______ useful tips from local experts before visiting a new place.\nCulture Connect helps you understand cultural differences; (5) ______, you can communicate more confidently and show greater respect for local communities. Whether you are travelling for business or pleasure, this app helps you prepare (6) ______ a richer cultural experience.\nDownload Culture Connect today and make every journey an opportunity to connect!"
+        },
+        {
+          "id": "anh-22",
+          "num": "Question 2",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (2):",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "Ø (no article)"
+          ],
+          "correctIndex": 1,
+          "quote": "❶ EXPLORE THE WORLD WITH “CULTURE CONNECT”!\nPlanning your next trip abroad? Want to discover local traditions and avoid cultural misunderstandings? Meet Culture Connect, a smart travel app designed to make every journey more meaningful!\nWith Culture Connect, you can explore (1) ______ traditions, festivals and customs from different countries. The app provides (2) ______ easy-to-follow guide to local etiquette, including greetings, dining habits and appropriate ways to show respect.\nIts (3) ______ allows you to discover cultural information based on your travel destination. You can also (4) ______ useful tips from local experts before visiting a new place.\nCulture Connect helps you understand cultural differences; (5) ______, you can communicate more confidently and show greater respect for local communities. Whether you are travelling for business or pleasure, this app helps you prepare (6) ______ a richer cultural experience.\nDownload Culture Connect today and make every journey an opportunity to connect!"
+        },
+        {
+          "id": "anh-23",
+          "num": "Question 3",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (3):",
+          "options": [
+            "personalised travel guide",
+            "travel personalised guide",
+            "guide personalised travel",
+            "personalised guide travel"
+          ],
+          "correctIndex": 0,
+          "quote": "❶ EXPLORE THE WORLD WITH “CULTURE CONNECT”!\nPlanning your next trip abroad? Want to discover local traditions and avoid cultural misunderstandings? Meet Culture Connect, a smart travel app designed to make every journey more meaningful!\nWith Culture Connect, you can explore (1) ______ traditions, festivals and customs from different countries. The app provides (2) ______ easy-to-follow guide to local etiquette, including greetings, dining habits and appropriate ways to show respect.\nIts (3) ______ allows you to discover cultural information based on your travel destination. You can also (4) ______ useful tips from local experts before visiting a new place.\nCulture Connect helps you understand cultural differences; (5) ______, you can communicate more confidently and show greater respect for local communities. Whether you are travelling for business or pleasure, this app helps you prepare (6) ______ a richer cultural experience.\nDownload Culture Connect today and make every journey an opportunity to connect!"
+        },
+        {
+          "id": "anh-24",
+          "num": "Question 4",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (4):",
+          "options": [
+            "give",
+            "make",
+            "get",
+            "take"
+          ],
+          "correctIndex": 2,
+          "quote": "❶ EXPLORE THE WORLD WITH “CULTURE CONNECT”!\nPlanning your next trip abroad? Want to discover local traditions and avoid cultural misunderstandings? Meet Culture Connect, a smart travel app designed to make every journey more meaningful!\nWith Culture Connect, you can explore (1) ______ traditions, festivals and customs from different countries. The app provides (2) ______ easy-to-follow guide to local etiquette, including greetings, dining habits and appropriate ways to show respect.\nIts (3) ______ allows you to discover cultural information based on your travel destination. You can also (4) ______ useful tips from local experts before visiting a new place.\nCulture Connect helps you understand cultural differences; (5) ______, you can communicate more confidently and show greater respect for local communities. Whether you are travelling for business or pleasure, this app helps you prepare (6) ______ a richer cultural experience.\nDownload Culture Connect today and make every journey an opportunity to connect!"
+        },
+        {
+          "id": "anh-25",
+          "num": "Question 5",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (5):",
+          "options": [
+            "however",
+            "therefore",
+            "although",
+            "meanwhile"
+          ],
+          "correctIndex": 1,
+          "quote": "❶ EXPLORE THE WORLD WITH “CULTURE CONNECT”!\nPlanning your next trip abroad? Want to discover local traditions and avoid cultural misunderstandings? Meet Culture Connect, a smart travel app designed to make every journey more meaningful!\nWith Culture Connect, you can explore (1) ______ traditions, festivals and customs from different countries. The app provides (2) ______ easy-to-follow guide to local etiquette, including greetings, dining habits and appropriate ways to show respect.\nIts (3) ______ allows you to discover cultural information based on your travel destination. You can also (4) ______ useful tips from local experts before visiting a new place.\nCulture Connect helps you understand cultural differences; (5) ______, you can communicate more confidently and show greater respect for local communities. Whether you are travelling for business or pleasure, this app helps you prepare (6) ______ a richer cultural experience.\nDownload Culture Connect today and make every journey an opportunity to connect!"
+        },
+        {
+          "id": "anh-26",
+          "num": "Question 6",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (6):",
+          "options": [
+            "at",
+            "with",
+            "on",
+            "for"
+          ],
+          "correctIndex": 3,
+          "quote": "❶ EXPLORE THE WORLD WITH “CULTURE CONNECT”!\nPlanning your next trip abroad? Want to discover local traditions and avoid cultural misunderstandings? Meet Culture Connect, a smart travel app designed to make every journey more meaningful!\nWith Culture Connect, you can explore (1) ______ traditions, festivals and customs from different countries. The app provides (2) ______ easy-to-follow guide to local etiquette, including greetings, dining habits and appropriate ways to show respect.\nIts (3) ______ allows you to discover cultural information based on your travel destination. You can also (4) ______ useful tips from local experts before visiting a new place.\nCulture Connect helps you understand cultural differences; (5) ______, you can communicate more confidently and show greater respect for local communities. Whether you are travelling for business or pleasure, this app helps you prepare (6) ______ a richer cultural experience.\nDownload Culture Connect today and make every journey an opportunity to connect!"
+        },
+        {
+          "id": "anh-27",
+          "num": "Question 1",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (1):",
+          "options": [
+            "a smart assistant travel",
+            "a smart travel assistant",
+            "a travel smart assistant",
+            "a travel assistant smart"
+          ],
+          "correctIndex": 1,
+          "quote": "❷ TRAVEL SMARTER WITH “CITYGO”!\nTired of getting stuck in traffic during rush hours? Looking for a more convenient way to travel around the city? Meet CityGo, (1) ______ designed to make urban journeys easier and greener!\nCityGo helps you find (2) ______ routes and choose the best means of transport for your daily journeys. With (3) ______ user-friendly mobile app, you can check bus schedules, compare travel times and receive real-time traffic updates.\nCityGo also helps you identify nearby bus stops and public transport connections. You can also (4) ______ advantage of personalised travel suggestions to save time and avoid crowded roads.\n(5) ______, CityGo makes public transport easier to use and helps reduce traffic congestion. Whether you are commuting (6) ______ school or travelling across the city, CityGo makes every journey more convenient.\nDownload CityGo today and take a smarter step towards greener urban living!"
+        },
+        {
+          "id": "anh-28",
+          "num": "Question 2",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (2):",
+          "options": [
+            "efficient",
+            "crowded",
+            "unsuitable",
+            "complicated"
+          ],
+          "correctIndex": 0,
+          "quote": "❷ TRAVEL SMARTER WITH “CITYGO”!\nTired of getting stuck in traffic during rush hours? Looking for a more convenient way to travel around the city? Meet CityGo, (1) ______ designed to make urban journeys easier and greener!\nCityGo helps you find (2) ______ routes and choose the best means of transport for your daily journeys. With (3) ______ user-friendly mobile app, you can check bus schedules, compare travel times and receive real-time traffic updates.\nCityGo also helps you identify nearby bus stops and public transport connections. You can also (4) ______ advantage of personalised travel suggestions to save time and avoid crowded roads.\n(5) ______, CityGo makes public transport easier to use and helps reduce traffic congestion. Whether you are commuting (6) ______ school or travelling across the city, CityGo makes every journey more convenient.\nDownload CityGo today and take a smarter step towards greener urban living!"
+        },
+        {
+          "id": "anh-29",
+          "num": "Question 3",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (3):",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "Ø (no article)"
+          ],
+          "correctIndex": 0,
+          "quote": "❷ TRAVEL SMARTER WITH “CITYGO”!\nTired of getting stuck in traffic during rush hours? Looking for a more convenient way to travel around the city? Meet CityGo, (1) ______ designed to make urban journeys easier and greener!\nCityGo helps you find (2) ______ routes and choose the best means of transport for your daily journeys. With (3) ______ user-friendly mobile app, you can check bus schedules, compare travel times and receive real-time traffic updates.\nCityGo also helps you identify nearby bus stops and public transport connections. You can also (4) ______ advantage of personalised travel suggestions to save time and avoid crowded roads.\n(5) ______, CityGo makes public transport easier to use and helps reduce traffic congestion. Whether you are commuting (6) ______ school or travelling across the city, CityGo makes every journey more convenient.\nDownload CityGo today and take a smarter step towards greener urban living!"
+        },
+        {
+          "id": "anh-30",
+          "num": "Question 4",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (4):",
+          "options": [
+            "do",
+            "make",
+            "get",
+            "take"
+          ],
+          "correctIndex": 3,
+          "quote": "❷ TRAVEL SMARTER WITH “CITYGO”!\nTired of getting stuck in traffic during rush hours? Looking for a more convenient way to travel around the city? Meet CityGo, (1) ______ designed to make urban journeys easier and greener!\nCityGo helps you find (2) ______ routes and choose the best means of transport for your daily journeys. With (3) ______ user-friendly mobile app, you can check bus schedules, compare travel times and receive real-time traffic updates.\nCityGo also helps you identify nearby bus stops and public transport connections. You can also (4) ______ advantage of personalised travel suggestions to save time and avoid crowded roads.\n(5) ______, CityGo makes public transport easier to use and helps reduce traffic congestion. Whether you are commuting (6) ______ school or travelling across the city, CityGo makes every journey more convenient.\nDownload CityGo today and take a smarter step towards greener urban living!"
+        },
+        {
+          "id": "anh-31",
+          "num": "Question 5",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (5):",
+          "options": [
+            "However",
+            "What's more",
+            "In contrast",
+            "In conclusion"
+          ],
+          "correctIndex": 1,
+          "quote": "❷ TRAVEL SMARTER WITH “CITYGO”!\nTired of getting stuck in traffic during rush hours? Looking for a more convenient way to travel around the city? Meet CityGo, (1) ______ designed to make urban journeys easier and greener!\nCityGo helps you find (2) ______ routes and choose the best means of transport for your daily journeys. With (3) ______ user-friendly mobile app, you can check bus schedules, compare travel times and receive real-time traffic updates.\nCityGo also helps you identify nearby bus stops and public transport connections. You can also (4) ______ advantage of personalised travel suggestions to save time and avoid crowded roads.\n(5) ______, CityGo makes public transport easier to use and helps reduce traffic congestion. Whether you are commuting (6) ______ school or travelling across the city, CityGo makes every journey more convenient.\nDownload CityGo today and take a smarter step towards greener urban living!"
+        },
+        {
+          "id": "anh-32",
+          "num": "Question 6",
+          "section": "DẠNG 4: ĐỌC ĐIỀN TỪ / CỤM TỪ VÀO Ô TRỐNG (QUẢNG CÁO, TỜ RƠI, THÔNG BÁO)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (6):",
+          "options": [
+            "on",
+            "at",
+            "to",
+            "with"
+          ],
+          "correctIndex": 2,
+          "quote": "❷ TRAVEL SMARTER WITH “CITYGO”!\nTired of getting stuck in traffic during rush hours? Looking for a more convenient way to travel around the city? Meet CityGo, (1) ______ designed to make urban journeys easier and greener!\nCityGo helps you find (2) ______ routes and choose the best means of transport for your daily journeys. With (3) ______ user-friendly mobile app, you can check bus schedules, compare travel times and receive real-time traffic updates.\nCityGo also helps you identify nearby bus stops and public transport connections. You can also (4) ______ advantage of personalised travel suggestions to save time and avoid crowded roads.\n(5) ______, CityGo makes public transport easier to use and helps reduce traffic congestion. Whether you are commuting (6) ______ school or travelling across the city, CityGo makes every journey more convenient.\nDownload CityGo today and take a smarter step towards greener urban living!"
+        },
+        {
+          "id": "anh-33",
+          "num": "Question 1",
+          "section": "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (1):",
+          "options": [
+            "Although clothing styles are different, most countries share similar fashion trends.",
+            "From traditional costumes to modern outfits, clothing can reflect cultural identity.",
+            "As international fashion grows, traditional clothing attracts fewer young people.",
+            "Due to global trends, traditional clothes are mainly worn on special occasions."
+          ],
+          "correctIndex": 1,
+          "quote": "❶ GLOBAL CULTURAL DIVERSITY IN FASHION\nFashion is more than a way of choosing what to wear. It also reflects the history, traditions and values of different cultures. Around the world, people use clothing to express their identities and show their connection to their communities. (1) ______. For example, the sari is an important traditional garment in India, the kimono is closely associated with Japanese culture, while the ao dai is widely recognised as a symbol of national identity in Vietnam. These traditional garments often feature special colours, patterns and designs, (2) ______.\nToday, globalisation and social media have made fashion from different cultures more accessible. (3) ______. Nowadays, people can discover new styles and learn about traditions beyond their own countries. Many designers also include traditional patterns and materials in their collections. (4) ______ while appealing to modern consumers. However, designers need to understand the traditions behind these styles rather than simply copy their appearance.\nGlobal fashion offers opportunities for cultural exchange, but it also requires respect. (5) ______."
+        },
+        {
+          "id": "anh-34",
+          "num": "Question 2",
+          "section": "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (2):",
+          "options": [
+            "they have been passed down from one generation to another",
+            "which have been passed down from one generation to another",
+            "whom have been passed down from one generation to another",
+            "that have been passed down from one generation to another"
+          ],
+          "correctIndex": 1,
+          "quote": "❶ GLOBAL CULTURAL DIVERSITY IN FASHION\nFashion is more than a way of choosing what to wear. It also reflects the history, traditions and values of different cultures. Around the world, people use clothing to express their identities and show their connection to their communities. (1) ______. For example, the sari is an important traditional garment in India, the kimono is closely associated with Japanese culture, while the ao dai is widely recognised as a symbol of national identity in Vietnam. These traditional garments often feature special colours, patterns and designs, (2) ______.\nToday, globalisation and social media have made fashion from different cultures more accessible. (3) ______. Nowadays, people can discover new styles and learn about traditions beyond their own countries. Many designers also include traditional patterns and materials in their collections. (4) ______ while appealing to modern consumers. However, designers need to understand the traditions behind these styles rather than simply copy their appearance.\nGlobal fashion offers opportunities for cultural exchange, but it also requires respect. (5) ______."
+        },
+        {
+          "id": "anh-35",
+          "num": "Question 3",
+          "section": "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (3):",
+          "options": [
+            "However, traditional clothing is losing its popularity.",
+            "Therefore, fashion trends are becoming less connected worldwide.",
+            "Moreover, people now have fewer chances to explore other cultures.",
+            "In this way, fashion ideas can spread across cultures more easily."
+          ],
+          "correctIndex": 3,
+          "quote": "❶ GLOBAL CULTURAL DIVERSITY IN FASHION\nFashion is more than a way of choosing what to wear. It also reflects the history, traditions and values of different cultures. Around the world, people use clothing to express their identities and show their connection to their communities. (1) ______. For example, the sari is an important traditional garment in India, the kimono is closely associated with Japanese culture, while the ao dai is widely recognised as a symbol of national identity in Vietnam. These traditional garments often feature special colours, patterns and designs, (2) ______.\nToday, globalisation and social media have made fashion from different cultures more accessible. (3) ______. Nowadays, people can discover new styles and learn about traditions beyond their own countries. Many designers also include traditional patterns and materials in their collections. (4) ______ while appealing to modern consumers. However, designers need to understand the traditions behind these styles rather than simply copy their appearance.\nGlobal fashion offers opportunities for cultural exchange, but it also requires respect. (5) ______."
+        },
+        {
+          "id": "anh-36",
+          "num": "Question 4",
+          "section": "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (4):",
+          "options": [
+            "This allows traditional elements to remain meaningful",
+            "This allowing traditional elements to remain meaningful",
+            "This is allowed traditional elements remain meaningful",
+            "This has allowed traditional elements remaining meaningful"
+          ],
+          "correctIndex": 0,
+          "quote": "❶ GLOBAL CULTURAL DIVERSITY IN FASHION\nFashion is more than a way of choosing what to wear. It also reflects the history, traditions and values of different cultures. Around the world, people use clothing to express their identities and show their connection to their communities. (1) ______. For example, the sari is an important traditional garment in India, the kimono is closely associated with Japanese culture, while the ao dai is widely recognised as a symbol of national identity in Vietnam. These traditional garments often feature special colours, patterns and designs, (2) ______.\nToday, globalisation and social media have made fashion from different cultures more accessible. (3) ______. Nowadays, people can discover new styles and learn about traditions beyond their own countries. Many designers also include traditional patterns and materials in their collections. (4) ______ while appealing to modern consumers. However, designers need to understand the traditions behind these styles rather than simply copy their appearance.\nGlobal fashion offers opportunities for cultural exchange, but it also requires respect. (5) ______."
+        },
+        {
+          "id": "anh-37",
+          "num": "Question 5",
+          "section": "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (5):",
+          "options": [
+            "People should choose clothing based mainly on its price and convenience.",
+            "Traditional costumes are becoming less important as international fashion spreads.",
+            "Appreciating different clothing styles can help people respect other cultures.",
+            "Designers should focus on creating styles that only appeal to global consumers."
+          ],
+          "correctIndex": 2,
+          "quote": "❶ GLOBAL CULTURAL DIVERSITY IN FASHION\nFashion is more than a way of choosing what to wear. It also reflects the history, traditions and values of different cultures. Around the world, people use clothing to express their identities and show their connection to their communities. (1) ______. For example, the sari is an important traditional garment in India, the kimono is closely associated with Japanese culture, while the ao dai is widely recognised as a symbol of national identity in Vietnam. These traditional garments often feature special colours, patterns and designs, (2) ______.\nToday, globalisation and social media have made fashion from different cultures more accessible. (3) ______. Nowadays, people can discover new styles and learn about traditions beyond their own countries. Many designers also include traditional patterns and materials in their collections. (4) ______ while appealing to modern consumers. However, designers need to understand the traditions behind these styles rather than simply copy their appearance.\nGlobal fashion offers opportunities for cultural exchange, but it also requires respect. (5) ______."
+        },
+        {
+          "id": "anh-38",
+          "num": "Question 1",
+          "section": "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (1):",
+          "options": [
+            "many traditional activities help preserve local culture and history",
+            "some popular customs can have a negative impact on the environment",
+            "festivals offer visitors a chance to enjoy local food and entertainment",
+            "these celebrations attract large numbers of tourists every year"
+          ],
+          "correctIndex": 1,
+          "quote": "❷ GREEN FESTIVALS, CLEANER ENVIRONMENT\nFestivals are an important part of cultural life, bringing people together through music, food and traditional activities. However, (1) ______. For example, releasing balloons and sky lanterns may look beautiful, but they often leave litter behind and can harm wildlife. These materials, (2) ______, can remain in the natural environment for years.\nFireworks are another common feature of celebrations. Although fireworks create exciting displays, harmful substances are released into the air and may cause fires. Instead of relying on traditional fireworks, (3) ______.\nDecorations can also create environmental problems. During the Christmas season, millions of real and artificial trees are displayed in homes and public places. (4) ______. Therefore, people should think carefully before buying new decorations every year.\nFortunately, there are simple ways to make festivals greener. People can use reusable decorations, avoid single-use plastic and put rubbish in the right bins. (5) ______. By making these small changes to traditional festivities, everyone can help protect the environment while keeping the festive spirit alive."
+        },
+        {
+          "id": "anh-39",
+          "num": "Question 2",
+          "section": "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (2):",
+          "options": [
+            "that may take a long time to break down",
+            "may take a long time to break down",
+            "which they may take a long time to break down",
+            "which may take a long time to break down"
+          ],
+          "correctIndex": 3,
+          "quote": "❷ GREEN FESTIVALS, CLEANER ENVIRONMENT\nFestivals are an important part of cultural life, bringing people together through music, food and traditional activities. However, (1) ______. For example, releasing balloons and sky lanterns may look beautiful, but they often leave litter behind and can harm wildlife. These materials, (2) ______, can remain in the natural environment for years.\nFireworks are another common feature of celebrations. Although fireworks create exciting displays, harmful substances are released into the air and may cause fires. Instead of relying on traditional fireworks, (3) ______.\nDecorations can also create environmental problems. During the Christmas season, millions of real and artificial trees are displayed in homes and public places. (4) ______. Therefore, people should think carefully before buying new decorations every year.\nFortunately, there are simple ways to make festivals greener. People can use reusable decorations, avoid single-use plastic and put rubbish in the right bins. (5) ______. By making these small changes to traditional festivities, everyone can help protect the environment while keeping the festive spirit alive."
+        },
+        {
+          "id": "anh-40",
+          "num": "Question 3",
+          "section": "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (3):",
+          "options": [
+            "some communities organise light displays that created less pollution",
+            "some communities are organising light displays that create less pollution",
+            "some communities have organised light displays that creating less pollution",
+            "some communities to organise light displays that create less pollution"
+          ],
+          "correctIndex": 1,
+          "quote": "❷ GREEN FESTIVALS, CLEANER ENVIRONMENT\nFestivals are an important part of cultural life, bringing people together through music, food and traditional activities. However, (1) ______. For example, releasing balloons and sky lanterns may look beautiful, but they often leave litter behind and can harm wildlife. These materials, (2) ______, can remain in the natural environment for years.\nFireworks are another common feature of celebrations. Although fireworks create exciting displays, harmful substances are released into the air and may cause fires. Instead of relying on traditional fireworks, (3) ______.\nDecorations can also create environmental problems. During the Christmas season, millions of real and artificial trees are displayed in homes and public places. (4) ______. Therefore, people should think carefully before buying new decorations every year.\nFortunately, there are simple ways to make festivals greener. People can use reusable decorations, avoid single-use plastic and put rubbish in the right bins. (5) ______. By making these small changes to traditional festivities, everyone can help protect the environment while keeping the festive spirit alive."
+        },
+        {
+          "id": "anh-41",
+          "num": "Question 4",
+          "section": "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (4):",
+          "options": [
+            "Both types can affect the environment if they are not produced or disposed of responsibly",
+            "Both types are becoming more attractive because they are cheaper than other decorations",
+            "Real trees are always more environmentally friendly because they come from natural forests",
+            "Artificial trees are more popular because they can be displayed in almost every public place"
+          ],
+          "correctIndex": 0,
+          "quote": "❷ GREEN FESTIVALS, CLEANER ENVIRONMENT\nFestivals are an important part of cultural life, bringing people together through music, food and traditional activities. However, (1) ______. For example, releasing balloons and sky lanterns may look beautiful, but they often leave litter behind and can harm wildlife. These materials, (2) ______, can remain in the natural environment for years.\nFireworks are another common feature of celebrations. Although fireworks create exciting displays, harmful substances are released into the air and may cause fires. Instead of relying on traditional fireworks, (3) ______.\nDecorations can also create environmental problems. During the Christmas season, millions of real and artificial trees are displayed in homes and public places. (4) ______. Therefore, people should think carefully before buying new decorations every year.\nFortunately, there are simple ways to make festivals greener. People can use reusable decorations, avoid single-use plastic and put rubbish in the right bins. (5) ______. By making these small changes to traditional festivities, everyone can help protect the environment while keeping the festive spirit alive."
+        },
+        {
+          "id": "anh-42",
+          "num": "Question 5",
+          "section": "DẠNG 5: ĐỌC ĐIỀN CỤM TỪ / MỆNH ĐỀ VÀO Ô TRỐNG (ĐOẠN VĂN)",
+          "type": "mcq",
+          "stem": "Choose the best option for blank (5):",
+          "options": [
+            "These actions can encourage people to buy more decorations for their celebrations.",
+            "These actions can make traditional festivals more expensive to organise.",
+            "These actions can help reduce the amount of waste produced during festivals.",
+            "These actions can prevent people from taking part in traditional festival activities."
+          ],
+          "correctIndex": 2,
+          "quote": "❷ GREEN FESTIVALS, CLEANER ENVIRONMENT\nFestivals are an important part of cultural life, bringing people together through music, food and traditional activities. However, (1) ______. For example, releasing balloons and sky lanterns may look beautiful, but they often leave litter behind and can harm wildlife. These materials, (2) ______, can remain in the natural environment for years.\nFireworks are another common feature of celebrations. Although fireworks create exciting displays, harmful substances are released into the air and may cause fires. Instead of relying on traditional fireworks, (3) ______.\nDecorations can also create environmental problems. During the Christmas season, millions of real and artificial trees are displayed in homes and public places. (4) ______. Therefore, people should think carefully before buying new decorations every year.\nFortunately, there are simple ways to make festivals greener. People can use reusable decorations, avoid single-use plastic and put rubbish in the right bins. (5) ______. By making these small changes to traditional festivities, everyone can help protect the environment while keeping the festive spirit alive."
+        },
+        {
+          "id": "anh-43",
+          "num": "Question 1",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "The underlined word “«They»” in paragraph 1 refers to ______.",
+          "options": [
+            "table manners",
+            "people worldwide",
+            "cultures",
+            "misunderstandings"
+          ],
+          "correctIndex": 0,
+          "quote": "❶ TABLE MANNERS\nTable manners are the rules and customs people follow when eating together. «They» vary widely across cultures and reflect different traditions. Learning about them helps us show respect and avoid misunderstandings when dining with people from around the world.\nIn the United States and Canada, «politeness» and the proper use of utensils are important aspects of table etiquette. Chewing with the mouth closed and not talking while chewing are «essential» rules. In many social settings, diners are also expected to wait until everyone has been served before starting their meals.\nIn China, dishes are often placed in the centre of the table for everyone to share. Offering food to others before serving oneself is considered polite. In some dining settings, «slurping noodles and soup is acceptable and can express enjoyment». Diners should avoid sticking chopsticks upright into a bowl of rice because this resembles incense used in funeral rituals. In India, eating with the right hand is common in many traditional settings. Washing hands before and after meals is especially important. In addition, sharing dishes often reflects hospitality and a sense of community.\nAlthough table manners differ across cultures, they share an important purpose: showing respect for others. When dining with people from another country, we should observe their customs, ask politely when unsure and remain open-minded. By doing so, we can avoid cultural misunderstandings and build stronger connections with people around the world."
+        },
+        {
+          "id": "anh-44",
+          "num": "Question 2",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "The word “«politeness»” in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": [
+            "rudeness",
+            "kindness",
+            "courtesy",
+            "respect"
+          ],
+          "correctIndex": 0,
+          "quote": "❶ TABLE MANNERS\nTable manners are the rules and customs people follow when eating together. «They» vary widely across cultures and reflect different traditions. Learning about them helps us show respect and avoid misunderstandings when dining with people from around the world.\nIn the United States and Canada, «politeness» and the proper use of utensils are important aspects of table etiquette. Chewing with the mouth closed and not talking while chewing are «essential» rules. In many social settings, diners are also expected to wait until everyone has been served before starting their meals.\nIn China, dishes are often placed in the centre of the table for everyone to share. Offering food to others before serving oneself is considered polite. In some dining settings, «slurping noodles and soup is acceptable and can express enjoyment». Diners should avoid sticking chopsticks upright into a bowl of rice because this resembles incense used in funeral rituals. In India, eating with the right hand is common in many traditional settings. Washing hands before and after meals is especially important. In addition, sharing dishes often reflects hospitality and a sense of community.\nAlthough table manners differ across cultures, they share an important purpose: showing respect for others. When dining with people from another country, we should observe their customs, ask politely when unsure and remain open-minded. By doing so, we can avoid cultural misunderstandings and build stronger connections with people around the world."
+        },
+        {
+          "id": "anh-45",
+          "num": "Question 3",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "The word “«essential»” in paragraph 2 could be best replaced by ______.",
+          "options": [
+            "ordinary",
+            "necessary",
+            "convenient",
+            "familiar"
+          ],
+          "correctIndex": 1,
+          "quote": "❶ TABLE MANNERS\nTable manners are the rules and customs people follow when eating together. «They» vary widely across cultures and reflect different traditions. Learning about them helps us show respect and avoid misunderstandings when dining with people from around the world.\nIn the United States and Canada, «politeness» and the proper use of utensils are important aspects of table etiquette. Chewing with the mouth closed and not talking while chewing are «essential» rules. In many social settings, diners are also expected to wait until everyone has been served before starting their meals.\nIn China, dishes are often placed in the centre of the table for everyone to share. Offering food to others before serving oneself is considered polite. In some dining settings, «slurping noodles and soup is acceptable and can express enjoyment». Diners should avoid sticking chopsticks upright into a bowl of rice because this resembles incense used in funeral rituals. In India, eating with the right hand is common in many traditional settings. Washing hands before and after meals is especially important. In addition, sharing dishes often reflects hospitality and a sense of community.\nAlthough table manners differ across cultures, they share an important purpose: showing respect for others. When dining with people from another country, we should observe their customs, ask politely when unsure and remain open-minded. By doing so, we can avoid cultural misunderstandings and build stronger connections with people around the world."
+        },
+        {
+          "id": "anh-46",
+          "num": "Question 4",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "Why should diners avoid sticking chopsticks upright into a bowl of rice in China?",
+          "options": [
+            "It may make the rice difficult to share.",
+            "It is believed to show a lack of hospitality.",
+            "It resembles incense used in funerals.",
+            "It suggests that the food is not fresh."
+          ],
+          "correctIndex": 2,
+          "quote": "❶ TABLE MANNERS\nTable manners are the rules and customs people follow when eating together. «They» vary widely across cultures and reflect different traditions. Learning about them helps us show respect and avoid misunderstandings when dining with people from around the world.\nIn the United States and Canada, «politeness» and the proper use of utensils are important aspects of table etiquette. Chewing with the mouth closed and not talking while chewing are «essential» rules. In many social settings, diners are also expected to wait until everyone has been served before starting their meals.\nIn China, dishes are often placed in the centre of the table for everyone to share. Offering food to others before serving oneself is considered polite. In some dining settings, «slurping noodles and soup is acceptable and can express enjoyment». Diners should avoid sticking chopsticks upright into a bowl of rice because this resembles incense used in funeral rituals. In India, eating with the right hand is common in many traditional settings. Washing hands before and after meals is especially important. In addition, sharing dishes often reflects hospitality and a sense of community.\nAlthough table manners differ across cultures, they share an important purpose: showing respect for others. When dining with people from another country, we should observe their customs, ask politely when unsure and remain open-minded. By doing so, we can avoid cultural misunderstandings and build stronger connections with people around the world."
+        },
+        {
+          "id": "anh-47",
+          "num": "Question 5",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following is NOT mentioned in the passage?",
+          "options": [
+            "People in the United States and Canada should chew with their mouths closed.",
+            "Chinese people often share dishes placed in the centre of the table.",
+            "Indians commonly use the right hand when eating in traditional settings.",
+            "People in India are expected to use chopsticks when eating rice."
+          ],
+          "correctIndex": 3,
+          "quote": "❶ TABLE MANNERS\nTable manners are the rules and customs people follow when eating together. «They» vary widely across cultures and reflect different traditions. Learning about them helps us show respect and avoid misunderstandings when dining with people from around the world.\nIn the United States and Canada, «politeness» and the proper use of utensils are important aspects of table etiquette. Chewing with the mouth closed and not talking while chewing are «essential» rules. In many social settings, diners are also expected to wait until everyone has been served before starting their meals.\nIn China, dishes are often placed in the centre of the table for everyone to share. Offering food to others before serving oneself is considered polite. In some dining settings, «slurping noodles and soup is acceptable and can express enjoyment». Diners should avoid sticking chopsticks upright into a bowl of rice because this resembles incense used in funeral rituals. In India, eating with the right hand is common in many traditional settings. Washing hands before and after meals is especially important. In addition, sharing dishes often reflects hospitality and a sense of community.\nAlthough table manners differ across cultures, they share an important purpose: showing respect for others. When dining with people from another country, we should observe their customs, ask politely when unsure and remain open-minded. By doing so, we can avoid cultural misunderstandings and build stronger connections with people around the world."
+        },
+        {
+          "id": "anh-48",
+          "num": "Question 6",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n«“Slurping noodles and soup is acceptable and can express enjoyment.”»",
+          "options": [
+            "Eating noodles and soup quietly is considered a polite way to show enjoyment.",
+            "Making noises while eating noodles and soup is appropriate and may show pleasure.",
+            "Making noises while eating noodles and soup is often regarded as inappropriate.",
+            "Enjoying noodles and soup depends largely on how noisily people eat."
+          ],
+          "correctIndex": 1,
+          "quote": "❶ TABLE MANNERS\nTable manners are the rules and customs people follow when eating together. «They» vary widely across cultures and reflect different traditions. Learning about them helps us show respect and avoid misunderstandings when dining with people from around the world.\nIn the United States and Canada, «politeness» and the proper use of utensils are important aspects of table etiquette. Chewing with the mouth closed and not talking while chewing are «essential» rules. In many social settings, diners are also expected to wait until everyone has been served before starting their meals.\nIn China, dishes are often placed in the centre of the table for everyone to share. Offering food to others before serving oneself is considered polite. In some dining settings, «slurping noodles and soup is acceptable and can express enjoyment». Diners should avoid sticking chopsticks upright into a bowl of rice because this resembles incense used in funeral rituals. In India, eating with the right hand is common in many traditional settings. Washing hands before and after meals is especially important. In addition, sharing dishes often reflects hospitality and a sense of community.\nAlthough table manners differ across cultures, they share an important purpose: showing respect for others. When dining with people from another country, we should observe their customs, ask politely when unsure and remain open-minded. By doing so, we can avoid cultural misunderstandings and build stronger connections with people around the world."
+        },
+        {
+          "id": "anh-49",
+          "num": "Question 7",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "In which paragraph does the writer mention the importance of waiting until everyone has received their food before eating?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "correctIndex": 1,
+          "quote": "❶ TABLE MANNERS\nTable manners are the rules and customs people follow when eating together. «They» vary widely across cultures and reflect different traditions. Learning about them helps us show respect and avoid misunderstandings when dining with people from around the world.\nIn the United States and Canada, «politeness» and the proper use of utensils are important aspects of table etiquette. Chewing with the mouth closed and not talking while chewing are «essential» rules. In many social settings, diners are also expected to wait until everyone has been served before starting their meals.\nIn China, dishes are often placed in the centre of the table for everyone to share. Offering food to others before serving oneself is considered polite. In some dining settings, «slurping noodles and soup is acceptable and can express enjoyment». Diners should avoid sticking chopsticks upright into a bowl of rice because this resembles incense used in funeral rituals. In India, eating with the right hand is common in many traditional settings. Washing hands before and after meals is especially important. In addition, sharing dishes often reflects hospitality and a sense of community.\nAlthough table manners differ across cultures, they share an important purpose: showing respect for others. When dining with people from another country, we should observe their customs, ask politely when unsure and remain open-minded. By doing so, we can avoid cultural misunderstandings and build stronger connections with people around the world."
+        },
+        {
+          "id": "anh-50",
+          "num": "Question 8",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "In which paragraph does the writer suggest ways to avoid cultural misunderstandings when dining with people from different countries?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "correctIndex": 3,
+          "quote": "❶ TABLE MANNERS\nTable manners are the rules and customs people follow when eating together. «They» vary widely across cultures and reflect different traditions. Learning about them helps us show respect and avoid misunderstandings when dining with people from around the world.\nIn the United States and Canada, «politeness» and the proper use of utensils are important aspects of table etiquette. Chewing with the mouth closed and not talking while chewing are «essential» rules. In many social settings, diners are also expected to wait until everyone has been served before starting their meals.\nIn China, dishes are often placed in the centre of the table for everyone to share. Offering food to others before serving oneself is considered polite. In some dining settings, «slurping noodles and soup is acceptable and can express enjoyment». Diners should avoid sticking chopsticks upright into a bowl of rice because this resembles incense used in funeral rituals. In India, eating with the right hand is common in many traditional settings. Washing hands before and after meals is especially important. In addition, sharing dishes often reflects hospitality and a sense of community.\nAlthough table manners differ across cultures, they share an important purpose: showing respect for others. When dining with people from another country, we should observe their customs, ask politely when unsure and remain open-minded. By doing so, we can avoid cultural misunderstandings and build stronger connections with people around the world."
+        },
+        {
+          "id": "anh-51",
+          "num": "Question 1",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "The word “«here»” in paragraph 2 refers to ______.",
+          "options": [
+            "the Red River",
+            "the village",
+            "the motorway",
+            "the industrial zone"
+          ],
+          "correctIndex": 1,
+          "quote": "❷ URBANISING THE COUNTRYSIDE\nAn Binh used to be a small village on the bank of the Red River. Local people mainly worked on farms and grew their own food. Public transport was limited, so villagers just went around the local area by bicycle or on foot. The only way for them to reach another town was to cross the river by boat, then get on the train.\nLife began to change in 2000, when a bridge was built across the Red River, connecting the village to a major motorway. Since then, many local people have migrated to big cities. The village has also attracted people to come and start a business «here». In addition, a new industrial «zone» has been developed, providing jobs for people from An Binh and nearby villages. The infrastructure has also been improved. Clean water systems were installed, while high-rise buildings and supermarkets began to appear.\nToday, An Binh has developed into an urbanised town with a population of over 20,000. Life has become easier for its residents. However, this «rapid» growth has also created some new problems. A large number of young people are unemployed because they lack the necessary knowledge and skills required for factory jobs. Moreover, the growing population has put pressure on local infrastructure, while traffic and industrial activities have contributed to increasing pollution.\nDespite these problems, urbanisation has brought significant changes to An Binh. To ensure further development, the town needs to improve job training, upgrade public services and protect the environment. «With careful planning, An Binh can become a more modern and liveable place for future generations.»"
+        },
+        {
+          "id": "anh-52",
+          "num": "Question 2",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "The word “«zone»” in paragraph 2 could be best replaced by ______.",
+          "options": [
+            "height",
+            "space",
+            "time",
+            "area"
+          ],
+          "correctIndex": 3,
+          "quote": "❷ URBANISING THE COUNTRYSIDE\nAn Binh used to be a small village on the bank of the Red River. Local people mainly worked on farms and grew their own food. Public transport was limited, so villagers just went around the local area by bicycle or on foot. The only way for them to reach another town was to cross the river by boat, then get on the train.\nLife began to change in 2000, when a bridge was built across the Red River, connecting the village to a major motorway. Since then, many local people have migrated to big cities. The village has also attracted people to come and start a business «here». In addition, a new industrial «zone» has been developed, providing jobs for people from An Binh and nearby villages. The infrastructure has also been improved. Clean water systems were installed, while high-rise buildings and supermarkets began to appear.\nToday, An Binh has developed into an urbanised town with a population of over 20,000. Life has become easier for its residents. However, this «rapid» growth has also created some new problems. A large number of young people are unemployed because they lack the necessary knowledge and skills required for factory jobs. Moreover, the growing population has put pressure on local infrastructure, while traffic and industrial activities have contributed to increasing pollution.\nDespite these problems, urbanisation has brought significant changes to An Binh. To ensure further development, the town needs to improve job training, upgrade public services and protect the environment. «With careful planning, An Binh can become a more modern and liveable place for future generations.»"
+        },
+        {
+          "id": "anh-53",
+          "num": "Question 3",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "The word “«rapid»” in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": [
+            "sudden",
+            "gradual",
+            "fast",
+            "stable"
+          ],
+          "correctIndex": 1,
+          "quote": "❷ URBANISING THE COUNTRYSIDE\nAn Binh used to be a small village on the bank of the Red River. Local people mainly worked on farms and grew their own food. Public transport was limited, so villagers just went around the local area by bicycle or on foot. The only way for them to reach another town was to cross the river by boat, then get on the train.\nLife began to change in 2000, when a bridge was built across the Red River, connecting the village to a major motorway. Since then, many local people have migrated to big cities. The village has also attracted people to come and start a business «here». In addition, a new industrial «zone» has been developed, providing jobs for people from An Binh and nearby villages. The infrastructure has also been improved. Clean water systems were installed, while high-rise buildings and supermarkets began to appear.\nToday, An Binh has developed into an urbanised town with a population of over 20,000. Life has become easier for its residents. However, this «rapid» growth has also created some new problems. A large number of young people are unemployed because they lack the necessary knowledge and skills required for factory jobs. Moreover, the growing population has put pressure on local infrastructure, while traffic and industrial activities have contributed to increasing pollution.\nDespite these problems, urbanisation has brought significant changes to An Binh. To ensure further development, the town needs to improve job training, upgrade public services and protect the environment. «With careful planning, An Binh can become a more modern and liveable place for future generations.»"
+        },
+        {
+          "id": "anh-54",
+          "num": "Question 4",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following is NOT mentioned as a change in An Binh?",
+          "options": [
+            "The construction of a bridge across the Red River.",
+            "The development of an industrial zone.",
+            "The improvement of clean water systems.",
+            "The construction of an international airport."
+          ],
+          "correctIndex": 3,
+          "quote": "❷ URBANISING THE COUNTRYSIDE\nAn Binh used to be a small village on the bank of the Red River. Local people mainly worked on farms and grew their own food. Public transport was limited, so villagers just went around the local area by bicycle or on foot. The only way for them to reach another town was to cross the river by boat, then get on the train.\nLife began to change in 2000, when a bridge was built across the Red River, connecting the village to a major motorway. Since then, many local people have migrated to big cities. The village has also attracted people to come and start a business «here». In addition, a new industrial «zone» has been developed, providing jobs for people from An Binh and nearby villages. The infrastructure has also been improved. Clean water systems were installed, while high-rise buildings and supermarkets began to appear.\nToday, An Binh has developed into an urbanised town with a population of over 20,000. Life has become easier for its residents. However, this «rapid» growth has also created some new problems. A large number of young people are unemployed because they lack the necessary knowledge and skills required for factory jobs. Moreover, the growing population has put pressure on local infrastructure, while traffic and industrial activities have contributed to increasing pollution.\nDespite these problems, urbanisation has brought significant changes to An Binh. To ensure further development, the town needs to improve job training, upgrade public services and protect the environment. «With careful planning, An Binh can become a more modern and liveable place for future generations.»"
+        },
+        {
+          "id": "anh-55",
+          "num": "Question 5",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "An Binh had a convenient public transport system before 2000.",
+            "The industrial zone mainly provided jobs for people from big cities.",
+            "An Binh's population has grown to more than 20,000 people.",
+            "All young people in An Binh can easily find jobs in factories."
+          ],
+          "correctIndex": 2,
+          "quote": "❷ URBANISING THE COUNTRYSIDE\nAn Binh used to be a small village on the bank of the Red River. Local people mainly worked on farms and grew their own food. Public transport was limited, so villagers just went around the local area by bicycle or on foot. The only way for them to reach another town was to cross the river by boat, then get on the train.\nLife began to change in 2000, when a bridge was built across the Red River, connecting the village to a major motorway. Since then, many local people have migrated to big cities. The village has also attracted people to come and start a business «here». In addition, a new industrial «zone» has been developed, providing jobs for people from An Binh and nearby villages. The infrastructure has also been improved. Clean water systems were installed, while high-rise buildings and supermarkets began to appear.\nToday, An Binh has developed into an urbanised town with a population of over 20,000. Life has become easier for its residents. However, this «rapid» growth has also created some new problems. A large number of young people are unemployed because they lack the necessary knowledge and skills required for factory jobs. Moreover, the growing population has put pressure on local infrastructure, while traffic and industrial activities have contributed to increasing pollution.\nDespite these problems, urbanisation has brought significant changes to An Binh. To ensure further development, the town needs to improve job training, upgrade public services and protect the environment. «With careful planning, An Binh can become a more modern and liveable place for future generations.»"
+        },
+        {
+          "id": "anh-56",
+          "num": "Question 6",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n«“With careful planning, An Binh can become a more modern and liveable place for future generations.”»",
+          "options": [
+            "An Binh will certainly become a modern town without facing further challenges.",
+            "Proper planning can help make An Binh a better place to live in the future.",
+            "Future generations will need to leave An Binh to find better living conditions.",
+            "An Binh should focus on economic growth rather than improving living conditions."
+          ],
+          "correctIndex": 1,
+          "quote": "❷ URBANISING THE COUNTRYSIDE\nAn Binh used to be a small village on the bank of the Red River. Local people mainly worked on farms and grew their own food. Public transport was limited, so villagers just went around the local area by bicycle or on foot. The only way for them to reach another town was to cross the river by boat, then get on the train.\nLife began to change in 2000, when a bridge was built across the Red River, connecting the village to a major motorway. Since then, many local people have migrated to big cities. The village has also attracted people to come and start a business «here». In addition, a new industrial «zone» has been developed, providing jobs for people from An Binh and nearby villages. The infrastructure has also been improved. Clean water systems were installed, while high-rise buildings and supermarkets began to appear.\nToday, An Binh has developed into an urbanised town with a population of over 20,000. Life has become easier for its residents. However, this «rapid» growth has also created some new problems. A large number of young people are unemployed because they lack the necessary knowledge and skills required for factory jobs. Moreover, the growing population has put pressure on local infrastructure, while traffic and industrial activities have contributed to increasing pollution.\nDespite these problems, urbanisation has brought significant changes to An Binh. To ensure further development, the town needs to improve job training, upgrade public services and protect the environment. «With careful planning, An Binh can become a more modern and liveable place for future generations.»"
+        },
+        {
+          "id": "anh-57",
+          "num": "Question 7",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "In which paragraph does the writer mention the difficulties young people face in finding employment?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "correctIndex": 2,
+          "quote": "❷ URBANISING THE COUNTRYSIDE\nAn Binh used to be a small village on the bank of the Red River. Local people mainly worked on farms and grew their own food. Public transport was limited, so villagers just went around the local area by bicycle or on foot. The only way for them to reach another town was to cross the river by boat, then get on the train.\nLife began to change in 2000, when a bridge was built across the Red River, connecting the village to a major motorway. Since then, many local people have migrated to big cities. The village has also attracted people to come and start a business «here». In addition, a new industrial «zone» has been developed, providing jobs for people from An Binh and nearby villages. The infrastructure has also been improved. Clean water systems were installed, while high-rise buildings and supermarkets began to appear.\nToday, An Binh has developed into an urbanised town with a population of over 20,000. Life has become easier for its residents. However, this «rapid» growth has also created some new problems. A large number of young people are unemployed because they lack the necessary knowledge and skills required for factory jobs. Moreover, the growing population has put pressure on local infrastructure, while traffic and industrial activities have contributed to increasing pollution.\nDespite these problems, urbanisation has brought significant changes to An Binh. To ensure further development, the town needs to improve job training, upgrade public services and protect the environment. «With careful planning, An Binh can become a more modern and liveable place for future generations.»"
+        },
+        {
+          "id": "anh-58",
+          "num": "Question 8",
+          "section": "DẠNG 6: ĐỌC HIỂU (8 CÂU)",
+          "type": "mcq",
+          "stem": "In which paragraph does the writer mention measures to ensure the town's sustainable development?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "correctIndex": 3,
+          "quote": "❷ URBANISING THE COUNTRYSIDE\nAn Binh used to be a small village on the bank of the Red River. Local people mainly worked on farms and grew their own food. Public transport was limited, so villagers just went around the local area by bicycle or on foot. The only way for them to reach another town was to cross the river by boat, then get on the train.\nLife began to change in 2000, when a bridge was built across the Red River, connecting the village to a major motorway. Since then, many local people have migrated to big cities. The village has also attracted people to come and start a business «here». In addition, a new industrial «zone» has been developed, providing jobs for people from An Binh and nearby villages. The infrastructure has also been improved. Clean water systems were installed, while high-rise buildings and supermarkets began to appear.\nToday, An Binh has developed into an urbanised town with a population of over 20,000. Life has become easier for its residents. However, this «rapid» growth has also created some new problems. A large number of young people are unemployed because they lack the necessary knowledge and skills required for factory jobs. Moreover, the growing population has put pressure on local infrastructure, while traffic and industrial activities have contributed to increasing pollution.\nDespite these problems, urbanisation has brought significant changes to An Binh. To ensure further development, the town needs to improve job training, upgrade public services and protect the environment. «With careful planning, An Binh can become a more modern and liveable place for future generations.»"
+        },
+        {
+          "id": "anh-59",
+          "num": "Question 1",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "The underlined word “«remarkable»” in paragraph 1 could be best replaced by ______.",
+          "options": [
+            "ordinary",
+            "impressive",
+            "familiar",
+            "disappointing"
+          ],
+          "correctIndex": 1,
+          "quote": "❶ USAIN BOLT: A LEGEND OF SPEED\nUsain Bolt, often called \"the fastest man alive,\" is famous far beyond athletics. Born in Jamaica in 1986, he grew up in a small town and developed an early interest in sports, especially cricket and football. However, his «remarkable» speed soon led him to focus on track and field. His career took off at the 2008 Beijing Olympics, where he won the gold medal and set a 100-meter world record of 9.69 seconds.\n[I] In the 2009 World Championships, Bolt amazed the world again by breaking his own record with a time of 9.58 seconds, a record which still stands today. [II] Despite his tall, «powerful» build, which set him apart from many other sprinters, he continued to exceed expectations. [III] He often smiled, posed for cameras and sometimes even slowed down near the finish line, showing his great confidence. [IV]\nHowever, what truly makes Bolt's story inspiring is his journey to success. Early in his career, he faced several setbacks, including being diagnosed with scoliosis, a condition affecting the spine. Despite «this», he continued training hard and worked closely with his coaches and medical professionals to manage the condition and maintain his performance. «His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.»\nUsain Bolt retired from athletics in 2017, leaving behind a legacy of eight Olympic gold medals and numerous world records. His name has become synonymous with speed, and he remains a global icon, inspiring future generations to pursue their dreams with passion and determination."
+        },
+        {
+          "id": "anh-60",
+          "num": "Question 2",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following best summarises paragraph 1?",
+          "options": [
+            "Bolt's early interest in sports and remarkable speed led him to become a successful sprinter.",
+            "Bolt became interested in athletics only after winning his first Olympic gold medal.",
+            "Bolt's childhood was mainly influenced by his family's sporting achievements.",
+            "Bolt achieved international fame through his success in cricket and football."
+          ],
+          "correctIndex": 0,
+          "quote": "❶ USAIN BOLT: A LEGEND OF SPEED\nUsain Bolt, often called \"the fastest man alive,\" is famous far beyond athletics. Born in Jamaica in 1986, he grew up in a small town and developed an early interest in sports, especially cricket and football. However, his «remarkable» speed soon led him to focus on track and field. His career took off at the 2008 Beijing Olympics, where he won the gold medal and set a 100-meter world record of 9.69 seconds.\n[I] In the 2009 World Championships, Bolt amazed the world again by breaking his own record with a time of 9.58 seconds, a record which still stands today. [II] Despite his tall, «powerful» build, which set him apart from many other sprinters, he continued to exceed expectations. [III] He often smiled, posed for cameras and sometimes even slowed down near the finish line, showing his great confidence. [IV]\nHowever, what truly makes Bolt's story inspiring is his journey to success. Early in his career, he faced several setbacks, including being diagnosed with scoliosis, a condition affecting the spine. Despite «this», he continued training hard and worked closely with his coaches and medical professionals to manage the condition and maintain his performance. «His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.»\nUsain Bolt retired from athletics in 2017, leaving behind a legacy of eight Olympic gold medals and numerous world records. His name has become synonymous with speed, and he remains a global icon, inspiring future generations to pursue their dreams with passion and determination."
+        },
+        {
+          "id": "anh-61",
+          "num": "Question 3",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "The underlined word “«powerful»” in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": [
+            "weak",
+            "strong",
+            "muscular",
+            "energetic"
+          ],
+          "correctIndex": 0,
+          "quote": "❶ USAIN BOLT: A LEGEND OF SPEED\nUsain Bolt, often called \"the fastest man alive,\" is famous far beyond athletics. Born in Jamaica in 1986, he grew up in a small town and developed an early interest in sports, especially cricket and football. However, his «remarkable» speed soon led him to focus on track and field. His career took off at the 2008 Beijing Olympics, where he won the gold medal and set a 100-meter world record of 9.69 seconds.\n[I] In the 2009 World Championships, Bolt amazed the world again by breaking his own record with a time of 9.58 seconds, a record which still stands today. [II] Despite his tall, «powerful» build, which set him apart from many other sprinters, he continued to exceed expectations. [III] He often smiled, posed for cameras and sometimes even slowed down near the finish line, showing his great confidence. [IV]\nHowever, what truly makes Bolt's story inspiring is his journey to success. Early in his career, he faced several setbacks, including being diagnosed with scoliosis, a condition affecting the spine. Despite «this», he continued training hard and worked closely with his coaches and medical professionals to manage the condition and maintain his performance. «His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.»\nUsain Bolt retired from athletics in 2017, leaving behind a legacy of eight Olympic gold medals and numerous world records. His name has become synonymous with speed, and he remains a global icon, inspiring future generations to pursue their dreams with passion and determination."
+        },
+        {
+          "id": "anh-62",
+          "num": "Question 4",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Where in paragraph 2 does the following sentence best fit?\n“His relaxed and playful personality also made him popular with fans.”",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "correctIndex": 2,
+          "quote": "❶ USAIN BOLT: A LEGEND OF SPEED\nUsain Bolt, often called \"the fastest man alive,\" is famous far beyond athletics. Born in Jamaica in 1986, he grew up in a small town and developed an early interest in sports, especially cricket and football. However, his «remarkable» speed soon led him to focus on track and field. His career took off at the 2008 Beijing Olympics, where he won the gold medal and set a 100-meter world record of 9.69 seconds.\n[I] In the 2009 World Championships, Bolt amazed the world again by breaking his own record with a time of 9.58 seconds, a record which still stands today. [II] Despite his tall, «powerful» build, which set him apart from many other sprinters, he continued to exceed expectations. [III] He often smiled, posed for cameras and sometimes even slowed down near the finish line, showing his great confidence. [IV]\nHowever, what truly makes Bolt's story inspiring is his journey to success. Early in his career, he faced several setbacks, including being diagnosed with scoliosis, a condition affecting the spine. Despite «this», he continued training hard and worked closely with his coaches and medical professionals to manage the condition and maintain his performance. «His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.»\nUsain Bolt retired from athletics in 2017, leaving behind a legacy of eight Olympic gold medals and numerous world records. His name has become synonymous with speed, and he remains a global icon, inspiring future generations to pursue their dreams with passion and determination."
+        },
+        {
+          "id": "anh-63",
+          "num": "Question 5",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following is NOT mentioned as a characteristic of Usain Bolt?",
+          "options": [
+            "Having a tall and powerful build",
+            "Showing confidence during competitions",
+            "Being relaxed and playful on the track",
+            "Frequently slowing down near the finish line"
+          ],
+          "correctIndex": 3,
+          "quote": "❶ USAIN BOLT: A LEGEND OF SPEED\nUsain Bolt, often called \"the fastest man alive,\" is famous far beyond athletics. Born in Jamaica in 1986, he grew up in a small town and developed an early interest in sports, especially cricket and football. However, his «remarkable» speed soon led him to focus on track and field. His career took off at the 2008 Beijing Olympics, where he won the gold medal and set a 100-meter world record of 9.69 seconds.\n[I] In the 2009 World Championships, Bolt amazed the world again by breaking his own record with a time of 9.58 seconds, a record which still stands today. [II] Despite his tall, «powerful» build, which set him apart from many other sprinters, he continued to exceed expectations. [III] He often smiled, posed for cameras and sometimes even slowed down near the finish line, showing his great confidence. [IV]\nHowever, what truly makes Bolt's story inspiring is his journey to success. Early in his career, he faced several setbacks, including being diagnosed with scoliosis, a condition affecting the spine. Despite «this», he continued training hard and worked closely with his coaches and medical professionals to manage the condition and maintain his performance. «His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.»\nUsain Bolt retired from athletics in 2017, leaving behind a legacy of eight Olympic gold medals and numerous world records. His name has become synonymous with speed, and he remains a global icon, inspiring future generations to pursue their dreams with passion and determination."
+        },
+        {
+          "id": "anh-64",
+          "num": "Question 6",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "The word “«this»” in paragraph 3 refers to ______.",
+          "options": [
+            "his early interest in sports",
+            "his work with medical professionals",
+            "his dedication to training",
+            "his diagnosis of scoliosis"
+          ],
+          "correctIndex": 3,
+          "quote": "❶ USAIN BOLT: A LEGEND OF SPEED\nUsain Bolt, often called \"the fastest man alive,\" is famous far beyond athletics. Born in Jamaica in 1986, he grew up in a small town and developed an early interest in sports, especially cricket and football. However, his «remarkable» speed soon led him to focus on track and field. His career took off at the 2008 Beijing Olympics, where he won the gold medal and set a 100-meter world record of 9.69 seconds.\n[I] In the 2009 World Championships, Bolt amazed the world again by breaking his own record with a time of 9.58 seconds, a record which still stands today. [II] Despite his tall, «powerful» build, which set him apart from many other sprinters, he continued to exceed expectations. [III] He often smiled, posed for cameras and sometimes even slowed down near the finish line, showing his great confidence. [IV]\nHowever, what truly makes Bolt's story inspiring is his journey to success. Early in his career, he faced several setbacks, including being diagnosed with scoliosis, a condition affecting the spine. Despite «this», he continued training hard and worked closely with his coaches and medical professionals to manage the condition and maintain his performance. «His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.»\nUsain Bolt retired from athletics in 2017, leaving behind a legacy of eight Olympic gold medals and numerous world records. His name has become synonymous with speed, and he remains a global icon, inspiring future generations to pursue their dreams with passion and determination."
+        },
+        {
+          "id": "anh-65",
+          "num": "Question 7",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n«“His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.”»",
+          "options": [
+            "His achievements show that natural ability alone is enough to achieve goals.",
+            "His success shows that talent and effort can help people reach great goals.",
+            "His story suggests that hard work is unnecessary when people have natural talent.",
+            "His determination has encouraged millions to become professional athletes."
+          ],
+          "correctIndex": 1,
+          "quote": "❶ USAIN BOLT: A LEGEND OF SPEED\nUsain Bolt, often called \"the fastest man alive,\" is famous far beyond athletics. Born in Jamaica in 1986, he grew up in a small town and developed an early interest in sports, especially cricket and football. However, his «remarkable» speed soon led him to focus on track and field. His career took off at the 2008 Beijing Olympics, where he won the gold medal and set a 100-meter world record of 9.69 seconds.\n[I] In the 2009 World Championships, Bolt amazed the world again by breaking his own record with a time of 9.58 seconds, a record which still stands today. [II] Despite his tall, «powerful» build, which set him apart from many other sprinters, he continued to exceed expectations. [III] He often smiled, posed for cameras and sometimes even slowed down near the finish line, showing his great confidence. [IV]\nHowever, what truly makes Bolt's story inspiring is his journey to success. Early in his career, he faced several setbacks, including being diagnosed with scoliosis, a condition affecting the spine. Despite «this», he continued training hard and worked closely with his coaches and medical professionals to manage the condition and maintain his performance. «His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.»\nUsain Bolt retired from athletics in 2017, leaving behind a legacy of eight Olympic gold medals and numerous world records. His name has become synonymous with speed, and he remains a global icon, inspiring future generations to pursue their dreams with passion and determination."
+        },
+        {
+          "id": "anh-66",
+          "num": "Question 8",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Bolt won his first Olympic gold medal at the 2009 World Championships.",
+            "Bolt retired after winning nine Olympic gold medals.",
+            "Bolt was diagnosed with scoliosis after retiring from athletics.",
+            "Bolt broke his own 100-meter world record in 2009 World Championships."
+          ],
+          "correctIndex": 3,
+          "quote": "❶ USAIN BOLT: A LEGEND OF SPEED\nUsain Bolt, often called \"the fastest man alive,\" is famous far beyond athletics. Born in Jamaica in 1986, he grew up in a small town and developed an early interest in sports, especially cricket and football. However, his «remarkable» speed soon led him to focus on track and field. His career took off at the 2008 Beijing Olympics, where he won the gold medal and set a 100-meter world record of 9.69 seconds.\n[I] In the 2009 World Championships, Bolt amazed the world again by breaking his own record with a time of 9.58 seconds, a record which still stands today. [II] Despite his tall, «powerful» build, which set him apart from many other sprinters, he continued to exceed expectations. [III] He often smiled, posed for cameras and sometimes even slowed down near the finish line, showing his great confidence. [IV]\nHowever, what truly makes Bolt's story inspiring is his journey to success. Early in his career, he faced several setbacks, including being diagnosed with scoliosis, a condition affecting the spine. Despite «this», he continued training hard and worked closely with his coaches and medical professionals to manage the condition and maintain his performance. «His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.»\nUsain Bolt retired from athletics in 2017, leaving behind a legacy of eight Olympic gold medals and numerous world records. His name has become synonymous with speed, and he remains a global icon, inspiring future generations to pursue their dreams with passion and determination."
+        },
+        {
+          "id": "anh-67",
+          "num": "Question 9",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "What can be inferred about Usain Bolt from the passage?",
+          "options": [
+            "He depended mainly on his natural physical advantages to achieve success.",
+            "He was more interested in entertaining fans than winning competitions.",
+            "He overcame personal challenges through determination and professional support.",
+            "He decided to become a sprinter because he disliked other sports."
+          ],
+          "correctIndex": 2,
+          "quote": "❶ USAIN BOLT: A LEGEND OF SPEED\nUsain Bolt, often called \"the fastest man alive,\" is famous far beyond athletics. Born in Jamaica in 1986, he grew up in a small town and developed an early interest in sports, especially cricket and football. However, his «remarkable» speed soon led him to focus on track and field. His career took off at the 2008 Beijing Olympics, where he won the gold medal and set a 100-meter world record of 9.69 seconds.\n[I] In the 2009 World Championships, Bolt amazed the world again by breaking his own record with a time of 9.58 seconds, a record which still stands today. [II] Despite his tall, «powerful» build, which set him apart from many other sprinters, he continued to exceed expectations. [III] He often smiled, posed for cameras and sometimes even slowed down near the finish line, showing his great confidence. [IV]\nHowever, what truly makes Bolt's story inspiring is his journey to success. Early in his career, he faced several setbacks, including being diagnosed with scoliosis, a condition affecting the spine. Despite «this», he continued training hard and worked closely with his coaches and medical professionals to manage the condition and maintain his performance. «His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.»\nUsain Bolt retired from athletics in 2017, leaving behind a legacy of eight Olympic gold medals and numerous world records. His name has become synonymous with speed, and he remains a global icon, inspiring future generations to pursue their dreams with passion and determination."
+        },
+        {
+          "id": "anh-68",
+          "num": "Question 10",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Bolt's journey to become a famous athlete through his talent, hard work and determination.",
+            "The development of athletics and the changing physical characteristics of successful sprinters.",
+            "The challenges faced by professional athletes when preparing for international competitions.",
+            "Usain Bolt's achievements at the Olympic Games and his decision to retire in 2017."
+          ],
+          "correctIndex": 0,
+          "quote": "❶ USAIN BOLT: A LEGEND OF SPEED\nUsain Bolt, often called \"the fastest man alive,\" is famous far beyond athletics. Born in Jamaica in 1986, he grew up in a small town and developed an early interest in sports, especially cricket and football. However, his «remarkable» speed soon led him to focus on track and field. His career took off at the 2008 Beijing Olympics, where he won the gold medal and set a 100-meter world record of 9.69 seconds.\n[I] In the 2009 World Championships, Bolt amazed the world again by breaking his own record with a time of 9.58 seconds, a record which still stands today. [II] Despite his tall, «powerful» build, which set him apart from many other sprinters, he continued to exceed expectations. [III] He often smiled, posed for cameras and sometimes even slowed down near the finish line, showing his great confidence. [IV]\nHowever, what truly makes Bolt's story inspiring is his journey to success. Early in his career, he faced several setbacks, including being diagnosed with scoliosis, a condition affecting the spine. Despite «this», he continued training hard and worked closely with his coaches and medical professionals to manage the condition and maintain his performance. «His dedication and perseverance have inspired millions, proving that natural talent combined with hard work can lead to extraordinary achievements.»\nUsain Bolt retired from athletics in 2017, leaving behind a legacy of eight Olympic gold medals and numerous world records. His name has become synonymous with speed, and he remains a global icon, inspiring future generations to pursue their dreams with passion and determination."
+        },
+        {
+          "id": "anh-69",
+          "num": "Question 1",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "The word “«consumption»” in paragraph 1 could be best replaced by ______.",
+          "options": [
+            "usage",
+            "production",
+            "protection",
+            "reduction"
+          ],
+          "correctIndex": 0,
+          "quote": "❷ REDUCING ENERGY AND WATER WASTE AT SCHOOL\nSchools rely on electricity and water to provide a comfortable and effective learning environment. Lights, fans, air conditioners and computers are used daily, while water is essential for drinking, cleaning and maintaining school facilities. However, wasteful «consumption» of energy and water remains a common problem in many schools, placing an extra burden on both the environment and school budgets.\n[I] One common example is students leaving lights, fans or air conditioners on when «they» leave classrooms. [II] Similarly, taps in school restrooms are sometimes left running after use. [III] Although each incident may seem unimportant, repeated waste can lead to considerably higher utility bills and increased greenhouse gas emissions, contributing to climate change. [IV]\nSeveral practical measures can help address this issue. Schools could install motion-sensor lighting in suitable areas and water-saving taps in restrooms to reduce unnecessary consumption. Schools can also put up posters near switches and water taps or organise environmental campaigns to develop responsible habits.\n«Reducing energy and water waste requires more than modern equipment»; it also depends on everyone's willingness to act responsibly. By combining appropriate facilities with environmental education, schools can conserve valuable resources, reduce operating costs and create a more «sustainable» learning environment."
+        },
+        {
+          "id": "anh-70",
+          "num": "Question 2",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "The word “«they»” in paragraph 2 refers to ______.",
+          "options": [
+            "taps in school restrooms",
+            "students",
+            "classrooms",
+            "lights, fans or air conditioners"
+          ],
+          "correctIndex": 1,
+          "quote": "❷ REDUCING ENERGY AND WATER WASTE AT SCHOOL\nSchools rely on electricity and water to provide a comfortable and effective learning environment. Lights, fans, air conditioners and computers are used daily, while water is essential for drinking, cleaning and maintaining school facilities. However, wasteful «consumption» of energy and water remains a common problem in many schools, placing an extra burden on both the environment and school budgets.\n[I] One common example is students leaving lights, fans or air conditioners on when «they» leave classrooms. [II] Similarly, taps in school restrooms are sometimes left running after use. [III] Although each incident may seem unimportant, repeated waste can lead to considerably higher utility bills and increased greenhouse gas emissions, contributing to climate change. [IV]\nSeveral practical measures can help address this issue. Schools could install motion-sensor lighting in suitable areas and water-saving taps in restrooms to reduce unnecessary consumption. Schools can also put up posters near switches and water taps or organise environmental campaigns to develop responsible habits.\n«Reducing energy and water waste requires more than modern equipment»; it also depends on everyone's willingness to act responsibly. By combining appropriate facilities with environmental education, schools can conserve valuable resources, reduce operating costs and create a more «sustainable» learning environment."
+        },
+        {
+          "id": "anh-71",
+          "num": "Question 3",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Where in paragraph 2 does the following sentence best fit?\n“Such behaviour often results from forgetfulness or a lack of awareness.”",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "correctIndex": 2,
+          "quote": "❷ REDUCING ENERGY AND WATER WASTE AT SCHOOL\nSchools rely on electricity and water to provide a comfortable and effective learning environment. Lights, fans, air conditioners and computers are used daily, while water is essential for drinking, cleaning and maintaining school facilities. However, wasteful «consumption» of energy and water remains a common problem in many schools, placing an extra burden on both the environment and school budgets.\n[I] One common example is students leaving lights, fans or air conditioners on when «they» leave classrooms. [II] Similarly, taps in school restrooms are sometimes left running after use. [III] Although each incident may seem unimportant, repeated waste can lead to considerably higher utility bills and increased greenhouse gas emissions, contributing to climate change. [IV]\nSeveral practical measures can help address this issue. Schools could install motion-sensor lighting in suitable areas and water-saving taps in restrooms to reduce unnecessary consumption. Schools can also put up posters near switches and water taps or organise environmental campaigns to develop responsible habits.\n«Reducing energy and water waste requires more than modern equipment»; it also depends on everyone's willingness to act responsibly. By combining appropriate facilities with environmental education, schools can conserve valuable resources, reduce operating costs and create a more «sustainable» learning environment."
+        },
+        {
+          "id": "anh-72",
+          "num": "Question 4",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "Students waste school resources mainly because of poor facilities.",
+            "Careless habits can waste resources and lead to financial and environmental problems.",
+            "Schools face serious financial problems because students use too many computers.",
+            "Forgetfulness is the only reason why schools experience unnecessary energy consumption."
+          ],
+          "correctIndex": 1,
+          "quote": "❷ REDUCING ENERGY AND WATER WASTE AT SCHOOL\nSchools rely on electricity and water to provide a comfortable and effective learning environment. Lights, fans, air conditioners and computers are used daily, while water is essential for drinking, cleaning and maintaining school facilities. However, wasteful «consumption» of energy and water remains a common problem in many schools, placing an extra burden on both the environment and school budgets.\n[I] One common example is students leaving lights, fans or air conditioners on when «they» leave classrooms. [II] Similarly, taps in school restrooms are sometimes left running after use. [III] Although each incident may seem unimportant, repeated waste can lead to considerably higher utility bills and increased greenhouse gas emissions, contributing to climate change. [IV]\nSeveral practical measures can help address this issue. Schools could install motion-sensor lighting in suitable areas and water-saving taps in restrooms to reduce unnecessary consumption. Schools can also put up posters near switches and water taps or organise environmental campaigns to develop responsible habits.\n«Reducing energy and water waste requires more than modern equipment»; it also depends on everyone's willingness to act responsibly. By combining appropriate facilities with environmental education, schools can conserve valuable resources, reduce operating costs and create a more «sustainable» learning environment."
+        },
+        {
+          "id": "anh-73",
+          "num": "Question 5",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following is NOT MENTIONED as a measure to reduce energy and water waste?",
+          "options": [
+            "Installing motion-sensor lighting",
+            "Organising environmental campaigns",
+            "Using water-saving taps",
+            "Encouraging students to use solar panels"
+          ],
+          "correctIndex": 3,
+          "quote": "❷ REDUCING ENERGY AND WATER WASTE AT SCHOOL\nSchools rely on electricity and water to provide a comfortable and effective learning environment. Lights, fans, air conditioners and computers are used daily, while water is essential for drinking, cleaning and maintaining school facilities. However, wasteful «consumption» of energy and water remains a common problem in many schools, placing an extra burden on both the environment and school budgets.\n[I] One common example is students leaving lights, fans or air conditioners on when «they» leave classrooms. [II] Similarly, taps in school restrooms are sometimes left running after use. [III] Although each incident may seem unimportant, repeated waste can lead to considerably higher utility bills and increased greenhouse gas emissions, contributing to climate change. [IV]\nSeveral practical measures can help address this issue. Schools could install motion-sensor lighting in suitable areas and water-saving taps in restrooms to reduce unnecessary consumption. Schools can also put up posters near switches and water taps or organise environmental campaigns to develop responsible habits.\n«Reducing energy and water waste requires more than modern equipment»; it also depends on everyone's willingness to act responsibly. By combining appropriate facilities with environmental education, schools can conserve valuable resources, reduce operating costs and create a more «sustainable» learning environment."
+        },
+        {
+          "id": "anh-74",
+          "num": "Question 6",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "The word “«sustainable»” in paragraph 4 is OPPOSITE in meaning to ______.",
+          "options": [
+            "environmentally damaging",
+            "economically effective",
+            "environmentally friendly",
+            "socially acceptable"
+          ],
+          "correctIndex": 0,
+          "quote": "❷ REDUCING ENERGY AND WATER WASTE AT SCHOOL\nSchools rely on electricity and water to provide a comfortable and effective learning environment. Lights, fans, air conditioners and computers are used daily, while water is essential for drinking, cleaning and maintaining school facilities. However, wasteful «consumption» of energy and water remains a common problem in many schools, placing an extra burden on both the environment and school budgets.\n[I] One common example is students leaving lights, fans or air conditioners on when «they» leave classrooms. [II] Similarly, taps in school restrooms are sometimes left running after use. [III] Although each incident may seem unimportant, repeated waste can lead to considerably higher utility bills and increased greenhouse gas emissions, contributing to climate change. [IV]\nSeveral practical measures can help address this issue. Schools could install motion-sensor lighting in suitable areas and water-saving taps in restrooms to reduce unnecessary consumption. Schools can also put up posters near switches and water taps or organise environmental campaigns to develop responsible habits.\n«Reducing energy and water waste requires more than modern equipment»; it also depends on everyone's willingness to act responsibly. By combining appropriate facilities with environmental education, schools can conserve valuable resources, reduce operating costs and create a more «sustainable» learning environment."
+        },
+        {
+          "id": "anh-75",
+          "num": "Question 7",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following best paraphrases the underlined sentence?\n«“Reducing energy and water waste requires more than modern equipment”»?",
+          "options": [
+            "Modern equipment alone is not enough to reduce energy and water waste",
+            "Reducing energy and water waste involves simply using modern equipment",
+            "Modern equipment is necessary to prevent all forms of energy and water waste",
+            "Energy and water waste can only be reduced by replacing old equipment"
+          ],
+          "correctIndex": 0,
+          "quote": "❷ REDUCING ENERGY AND WATER WASTE AT SCHOOL\nSchools rely on electricity and water to provide a comfortable and effective learning environment. Lights, fans, air conditioners and computers are used daily, while water is essential for drinking, cleaning and maintaining school facilities. However, wasteful «consumption» of energy and water remains a common problem in many schools, placing an extra burden on both the environment and school budgets.\n[I] One common example is students leaving lights, fans or air conditioners on when «they» leave classrooms. [II] Similarly, taps in school restrooms are sometimes left running after use. [III] Although each incident may seem unimportant, repeated waste can lead to considerably higher utility bills and increased greenhouse gas emissions, contributing to climate change. [IV]\nSeveral practical measures can help address this issue. Schools could install motion-sensor lighting in suitable areas and water-saving taps in restrooms to reduce unnecessary consumption. Schools can also put up posters near switches and water taps or organise environmental campaigns to develop responsible habits.\n«Reducing energy and water waste requires more than modern equipment»; it also depends on everyone's willingness to act responsibly. By combining appropriate facilities with environmental education, schools can conserve valuable resources, reduce operating costs and create a more «sustainable» learning environment."
+        },
+        {
+          "id": "anh-76",
+          "num": "Question 8",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Schools mainly use electricity for teaching and water for cleaning.",
+            "Students always turn off electrical devices before leaving classrooms.",
+            "Repeated waste of resources can increase schools' operating costs.",
+            "Environmental campaigns are more effective than modern equipment."
+          ],
+          "correctIndex": 2,
+          "quote": "❷ REDUCING ENERGY AND WATER WASTE AT SCHOOL\nSchools rely on electricity and water to provide a comfortable and effective learning environment. Lights, fans, air conditioners and computers are used daily, while water is essential for drinking, cleaning and maintaining school facilities. However, wasteful «consumption» of energy and water remains a common problem in many schools, placing an extra burden on both the environment and school budgets.\n[I] One common example is students leaving lights, fans or air conditioners on when «they» leave classrooms. [II] Similarly, taps in school restrooms are sometimes left running after use. [III] Although each incident may seem unimportant, repeated waste can lead to considerably higher utility bills and increased greenhouse gas emissions, contributing to climate change. [IV]\nSeveral practical measures can help address this issue. Schools could install motion-sensor lighting in suitable areas and water-saving taps in restrooms to reduce unnecessary consumption. Schools can also put up posters near switches and water taps or organise environmental campaigns to develop responsible habits.\n«Reducing energy and water waste requires more than modern equipment»; it also depends on everyone's willingness to act responsibly. By combining appropriate facilities with environmental education, schools can conserve valuable resources, reduce operating costs and create a more «sustainable» learning environment."
+        },
+        {
+          "id": "anh-77",
+          "num": "Question 9",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "What can be inferred from the passage?",
+          "options": [
+            "Environmental protection requires cooperation between schools and students.",
+            "Schools with modern facilities always have lower operating costs.",
+            "Students are more likely to save resources when they receive rewards.",
+            "Environmental campaigns are less effective than practical activities."
+          ],
+          "correctIndex": 0,
+          "quote": "❷ REDUCING ENERGY AND WATER WASTE AT SCHOOL\nSchools rely on electricity and water to provide a comfortable and effective learning environment. Lights, fans, air conditioners and computers are used daily, while water is essential for drinking, cleaning and maintaining school facilities. However, wasteful «consumption» of energy and water remains a common problem in many schools, placing an extra burden on both the environment and school budgets.\n[I] One common example is students leaving lights, fans or air conditioners on when «they» leave classrooms. [II] Similarly, taps in school restrooms are sometimes left running after use. [III] Although each incident may seem unimportant, repeated waste can lead to considerably higher utility bills and increased greenhouse gas emissions, contributing to climate change. [IV]\nSeveral practical measures can help address this issue. Schools could install motion-sensor lighting in suitable areas and water-saving taps in restrooms to reduce unnecessary consumption. Schools can also put up posters near switches and water taps or organise environmental campaigns to develop responsible habits.\n«Reducing energy and water waste requires more than modern equipment»; it also depends on everyone's willingness to act responsibly. By combining appropriate facilities with environmental education, schools can conserve valuable resources, reduce operating costs and create a more «sustainable» learning environment."
+        },
+        {
+          "id": "anh-78",
+          "num": "Question 10",
+          "section": "DẠNG 7: ĐỌC HIỂU (10 CÂU)",
+          "type": "mcq",
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "The importance of modern facilities in creating an effective learning environment.",
+            "The role of students in raising environmental awareness through school campaigns.",
+            "Common causes of energy and water waste at school and practical ways to reduce it.",
+            "The benefits of saving energy and water in reducing school operating costs."
+          ],
+          "correctIndex": 2,
+          "quote": "❷ REDUCING ENERGY AND WATER WASTE AT SCHOOL\nSchools rely on electricity and water to provide a comfortable and effective learning environment. Lights, fans, air conditioners and computers are used daily, while water is essential for drinking, cleaning and maintaining school facilities. However, wasteful «consumption» of energy and water remains a common problem in many schools, placing an extra burden on both the environment and school budgets.\n[I] One common example is students leaving lights, fans or air conditioners on when «they» leave classrooms. [II] Similarly, taps in school restrooms are sometimes left running after use. [III] Although each incident may seem unimportant, repeated waste can lead to considerably higher utility bills and increased greenhouse gas emissions, contributing to climate change. [IV]\nSeveral practical measures can help address this issue. Schools could install motion-sensor lighting in suitable areas and water-saving taps in restrooms to reduce unnecessary consumption. Schools can also put up posters near switches and water taps or organise environmental campaigns to develop responsible habits.\n«Reducing energy and water waste requires more than modern equipment»; it also depends on everyone's willingness to act responsibly. By combining appropriate facilities with environmental education, schools can conserve valuable resources, reduce operating costs and create a more «sustainable» learning environment."
         }
       ]
     }

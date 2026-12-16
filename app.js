@@ -286,7 +286,7 @@
       ? `Thi Tổng Hợp Đề Cương ${DATA.subjects.length} Môn`
       : `Ôn Tập ${subj.name}`;
     document.getElementById("config-desc").textContent = isAll
-      ? `Trộn toàn bộ ${DATA.totalQuestions} câu hỏi từ Hóa học, Lịch sử, Vật lí, Địa lí và Sinh học.`
+      ? `Trộn toàn bộ ${DATA.totalQuestions} câu hỏi từ Hóa học, Lịch sử, Vật lí, Địa lí, Sinh học và Tiếng Anh.`
       : subj.description;
 
     const secSelect = document.getElementById("filter-section");
@@ -1029,7 +1029,7 @@
       frag.appendChild(empty);
     }
 
-    const subjLabel = studySubjectId === "all" ? "Tất cả 5 môn" : getSubject(studySubjectId).name;
+    const subjLabel = studySubjectId === "all" ? `Tất cả ${DATA.subjects.length} môn` : getSubject(studySubjectId).name;
     document.getElementById("study-title").textContent = `Xem Đề & Đáp Án Đỏ — ${subjLabel} (${totalShown} câu)`;
     listEl.appendChild(frag);
   }
