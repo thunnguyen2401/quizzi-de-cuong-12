@@ -279,14 +279,14 @@
     const subj = isAll ? null : getSubject(subjectId);
 
     const badge = document.getElementById("config-subject-badge");
-    badge.textContent = isAll ? "📚 Tổng hợp 4 môn" : `${subj.icon} ${subj.name}`;
+    badge.textContent = isAll ? `📚 Tổng hợp ${DATA.subjects.length} môn` : `${subj.icon} ${subj.name}`;
     badge.style.background = isAll ? "linear-gradient(135deg,#9333ea,#ec4899)" : subj.gradient;
 
     document.getElementById("config-title").textContent = isAll
-      ? "Thi Tổng Hợp Đề Cương 4 Môn"
+      ? `Thi Tổng Hợp Đề Cương ${DATA.subjects.length} Môn`
       : `Ôn Tập ${subj.name}`;
     document.getElementById("config-desc").textContent = isAll
-      ? "Trộn toàn bộ 278 câu hỏi từ Hóa học, Lịch sử, Vật lí và Địa lí."
+      ? `Trộn toàn bộ ${DATA.totalQuestions} câu hỏi từ Hóa học, Lịch sử, Vật lí, Địa lí và Sinh học.`
       : subj.description;
 
     const secSelect = document.getElementById("filter-section");
@@ -873,7 +873,7 @@
   // ==================== STUDY SHEET VIEW ====================
   function openStudySheet(subjectId) {
     const sel = document.getElementById("study-subject-select");
-    sel.innerHTML = `<option value="all">Tất cả 4 môn (278 câu)</option>`;
+    sel.innerHTML = `<option value="all">Tất cả ${DATA.subjects.length} môn (${DATA.totalQuestions} câu)</option>`;
     DATA.subjects.forEach((s) => {
       const opt = document.createElement("option");
       opt.value = s.id;
@@ -1032,7 +1032,7 @@
   document.getElementById("btn-start-quiz").addEventListener("click", () => {
     const pool = getFilteredConfigQuestions();
     const limit = document.getElementById("filter-count").value;
-    const title = currentSubjectId === "all" ? "Tổng hợp 4 môn" : getSubject(currentSubjectId).name;
+    const title = currentSubjectId === "all" ? `Tổng hợp ${DATA.subjects.length} môn` : getSubject(currentSubjectId).name;
     startQuiz(pool, title, { limit, subjectKey: currentSubjectId });
   });
   document.getElementById("btn-open-study").addEventListener("click", () => openStudySheet(currentSubjectId));

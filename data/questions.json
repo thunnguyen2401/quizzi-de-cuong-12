@@ -1,6 +1,6 @@
 {
   "title": "Đề Cương Ôn Tập Lớp 12 — Quizizz",
-  "totalQuestions": 278,
+  "totalQuestions": 322,
   "subjects": [
     {
       "id": "hoa",
@@ -4740,6 +4740,673 @@
           "stem": "Năm 2024, giá trị sản xuất công nghiệp, xây dựng của nước ta đạt 4 318 248,8 tỉ đồng, tổng GDP đạt 11 510 328,9 tỉ đồng. Hãy cho biết giá trị sản xuất công nghiệp, xây dựng chiếm bao nhiêu phần trăm trong cơ cấu GDP của nước ta năm 2024 (làm tròn kết quả đến một chữ số thập phân).",
           "answer": "37,5 (%)",
           "solution": "Tỉ trọng công nghiệp, xây dựng = (4 318 248,8 / 11 510 328,9) × 100% ≈ 37,516% ≈ 37,5%. → Kết quả: 37,5 (%)"
+        }
+      ]
+    },
+    {
+      "id": "sinh",
+      "name": "Sinh học 12",
+      "shortName": "Sinh học",
+      "icon": "🧬",
+      "color": "#ec4899",
+      "gradient": "linear-gradient(135deg, #db2777 0%, #f43f5e 100%)",
+      "description": "44 câu ôn tập HK I: 31 câu Trắc nghiệm + 5 câu Đúng/Sai + 8 câu Trả lời ngắn",
+      "sections": [
+        "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "Phần II. Trắc nghiệm Đúng/Sai",
+        "Phần III. Trả lời ngắn"
+      ],
+      "questions": [
+        {
+          "id": "sinh-1",
+          "num": "Câu 1",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Một đoạn gene có trình tự nucleotide là 3’AGCTTAGCA5’. Trình tự các nucleotide trên mạch bổ sung của đoạn Gene trên là:",
+          "options": [
+            "3’TCGAATCGT5’",
+            "5’AGCTTAGCA3’",
+            "5’TCGAATCGT3’",
+            "5’UCGAAUCGU3’"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "sinh-2",
+          "num": "Câu 2",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Trong thành phần cấu trúc của một gene điển hình gồm có các phần:",
+          "options": [
+            "Vùng điều hòa, vùng mã hóa và vùng kết thúc",
+            "Vùng cấu trúc, vùng mã hóa và vùng kết thúc",
+            "Vùng khởi động, vùng vận hành và vùng cấu trúc",
+            "Vùng khởi động, vùng mã hóa và vùng kết thúc"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-3",
+          "num": "Câu 3",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Gene là một đoạn trình trự nucleotide trên DNA mang thông tin di truyền:",
+          "options": [
+            "Mã hóa cho một chuỗi polypeptide hoặc một phân tử RNA.",
+            "Quy định cơ chế di truyền",
+            "Quy định cấu trúc của một phân tử protein.",
+            "Mã hóa các amino acid"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-4",
+          "num": "Câu 4",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Quá trình nhân đôi DNA được thực hiện theo nguyên tắc nào sau đây?",
+          "options": [
+            "Hai mạch được tổng hợp theo nguyên tắc bổ sung song song liên tục.",
+            "Nguyên tắc bổ sung và nguyên tắc bán bảo toàn.",
+            "Mạch liên tục hướng vào, mạch gián đoạn hướng ra chạc ba tái bản.",
+            "Một mạch được tổng hợp gián đoạn, một mạch được tổng hợp liên tục."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "sinh-5",
+          "num": "Câu 5",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Nucleotide uracil (U) không phải là đơn phân của phân tử nào sau đây?",
+          "options": [
+            "rRNA.",
+            "tRNA.",
+            "DNA.",
+            "mRNA."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "sinh-6",
+          "num": "Câu 6",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Phiên mã là quá trình tổng hợp nên phân tử nào sau đây?",
+          "options": [
+            "Protein",
+            "DNA",
+            "RNA",
+            "DNA và RNA"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "sinh-7",
+          "num": "Câu 7",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Các bộ ba trên mRNA có vai trò quy định tín hiệu kết thúc quá trình dịch mã là:",
+          "options": [
+            "3’GAU5’; 3’AAU5’; 3’AUG5’",
+            "3’UAG5’; 3’UAA5’; 3’AGU5’.",
+            "3’UAG5’; 3’UAA5’; 3’UGA5’",
+            "3’GAU5’; 3’AAU5’; 3’AGU5’"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "sinh-8",
+          "num": "Câu 8",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Trong cơ chế điều hòa hoạt động của gene ở sinh vật nhân sơ, theo mô hình operon Lac, gene điều hòa có vai trò",
+          "options": [
+            "tiếp xúc với enzyme RNA polimerase để xúc tác quá trình phiên mã.",
+            "mang thông tin qui định cấu trúc protein ức chế.",
+            "mang thông tin qui định cấu trúc enzyme RNA polymerase.",
+            "kiểm soát và vận hành hoạt động của operon."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "sinh-9",
+          "num": "Câu 9",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Trình tự các thành phần của một Operon là",
+          "options": [
+            "vùng vận hành - vùng khởi động - nhóm gene cấu trúc.",
+            "vùng khởi động - vùng vận hành - nhóm gene cấu trúc.",
+            "nhóm gene cấu trúc - vùng vận hành - vùng khởi động.",
+            "nhóm gene cấu trúc - vùng khởi động - vùng vận hành."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "sinh-10",
+          "num": "Câu 10",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Điều hòa hoạt động gene chính là",
+          "options": [
+            "Điều hòa lượng sản phẩm do gene tạo ra",
+            "Điều hòa lượng mRNA",
+            "Điều hòa lượng tRNA",
+            "Điều hòa lượng rRNA"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-11",
+          "num": "Câu 11",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Đột biến điểm gồm các dạng:",
+          "options": [
+            "mất, thêm một cặp nucleotide.",
+            "mất, thêm hoặc thay thế một cặp nucleotide.",
+            "mất, thêm, thay thế hoặc đảo một cặp nucleotide.",
+            "mất, thêm hoặc thay thế một vài cặp nucleotide."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "sinh-12",
+          "num": "Câu 12",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Thể đột biến là",
+          "options": [
+            "những cơ thể mang allele đột biến đã biểu hiện thành kiểu hình.",
+            "những cơ thể mang đột biến gene hoặc đột biến NST.",
+            "những cơ thể mang đột biến gene trội hoặc đột biến gene lặn.",
+            "những cơ thể mang đột biến nhưng chưa được biểu hiện ra kiểu hình."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-13",
+          "num": "Câu 13",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Loại đột biến điểm nào xảy ra làm tăng 2 liên kết hydrogen của gene?",
+          "options": [
+            "Thêm 1 cặp nucleotide A - T.",
+            "Thay thế 1 cặp A - T bằng 1 cặp G - C.",
+            "Thay thế 2 cặp A - T bằng 2 cặp T - A.",
+            "Mất 1 cặp nucleotide A - T."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-14",
+          "num": "Câu 14",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Loại đột biến điểm nào xảy ra làm giảm 2 liên kết hydrogen của gene",
+          "options": [
+            "Thêm 3 cặp nucleotide G - C.",
+            "Thay thế 3 cặp A - T bằng 3 cặp G - C.",
+            "Thay thế 3 cặp A - T bằng 3 cặp T-A.",
+            "Mất 1 cặp nucleotide A - T."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "sinh-15",
+          "num": "Câu 15",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Khi nói về đột biến gene, trong các phát biểu sau, có bao nhiêu phát biểu đúng?\nI. Đột biến thay thế một cặp nucleotide luôn dẫn đến kết thúc sớm quá trình dịch mã.\nII. Đột biến gene tạo ra các allele mới làm phong phú vốn gene của quần thể.\nIII. Đột biến điểm là dạng đột biến gene liên quan đến một cặp nucleotide.\nIV. Đột biến gene có thể gây hại nhưng cũng có thể vô hại hoặc có lợi cho thể đột biến.",
+          "options": [
+            "1.",
+            "2.",
+            "3.",
+            "4."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "sinh-16",
+          "num": "Câu 16",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Trong các mức cấu trúc siêu hiển vi của nhiễm sắc thể điển hình ở sinh vật nhân thực, mức cấu trúc nào sau đây có đường kính 10 nm?",
+          "options": [
+            "sợi siêu xoắn.",
+            "nucleosome.",
+            "sợi nhiễm sắc.",
+            "sợi cơ bản."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "sinh-17",
+          "num": "Câu 17",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Một đoạn NST của ruồi giấm có trình tự các gene như sau: ABCDE●GHIK (dấu ● là tâm động). Do xảy ra đột biến mất đoạn ABC, trình tự các gene trên NST sau đột biến là",
+          "options": [
+            "DE●GHIK.",
+            "DE●GHABСІК.",
+            "E●GHIK.",
+            "CBADE●GHIK."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-18",
+          "num": "Câu 18",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Loại đột biến NST nào sau đây làm giảm lượng vật chất di truyền trong tế bào?",
+          "options": [
+            "Mất đoạn.",
+            "Đảo đoạn.",
+            "Lặp đoạn.",
+            "Đa bội."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-19",
+          "num": "Câu 19",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Thể đột biến nào sau đây có bộ NST 2n - 1?",
+          "options": [
+            "Thể một.",
+            "Thể tứ bội.",
+            "Thể tam bội.",
+            "Thể ba."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-20",
+          "num": "Câu 20",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Những phép lai nào sau đây được gọi là lai phân tích?",
+          "options": [
+            "P: Aa × Aa và P: AaBb × aabb.",
+            "P: Aa × aa và P: AaBb × aabb.",
+            "P: Aa × aa và P: Aabb × aaBb.",
+            "P: Aa × aa và P: AaBb × AaBb."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "sinh-21",
+          "num": "Câu 21",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Trong các thí nghiệm của Mendel, khi lai bố mẹ thuần chủng khác nhau về một cặp tính trạng tương phản, ông nhận thấy ở thế hệ F2",
+          "options": [
+            "Có sự phân li theo tỉ lệ 3 trội: 1 lặn.",
+            "Có sự phân li theo tỉ lệ 1 trội: 1 lặn.",
+            "Đều có kiểu hình khác bố mẹ.",
+            "Đều có kiểu hình giống bố mẹ."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-22",
+          "num": "Câu 22",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Cho biết allele D quy định hoa đỏ trội không hoàn toàn so với allele d quy định hoa trắng. Tính trạng trung gian sẽ có hoa màu hồng. Theo lí thuyết, phép lai giữa các cây có kiểu gene nào sau đây tạo ra đời con có 3 loại kiểu hình?",
+          "options": [
+            "Dd × Dd",
+            "DD × Dd",
+            "Dd × dd",
+            "DD × dd"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-23",
+          "num": "Câu 23",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Cơ thể nào sau đây là cơ thể dị hợp về 1 cặp gene?",
+          "options": [
+            "AaBbDdEe.",
+            "AaBBddEe.",
+            "AaBBddEE.",
+            "AaBBDdEe"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "sinh-24",
+          "num": "Câu 24",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Đối tượng nghiên cứu di truyền học của Mendel là gì?",
+          "options": [
+            "đậu Hà Lan.",
+            "ruồi giấm.",
+            "hoa phấn.",
+            "lúa mì."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-25",
+          "num": "Câu 25",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Đâu là phát biểu đúng về tính đa hiệu của gene",
+          "options": [
+            "luôn tạo ra sản phẩm có năng suất và chất lượng rất cao.",
+            "là hiện tượng một gene chi phối hai hay nhiều tính trạng khác nhau.",
+            "là hiện tượng một gene quy định nhiều loại tARN khác nhau.",
+            "là hiện tượng một gene quy định sự biểu hiện của một tính trạng"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "sinh-26",
+          "num": "Câu 26",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Thế nào là gene đa allele",
+          "options": [
+            "Một gene có thể bị đột biến theo nhiều cách khác nhau, tạo nên nhiều allele",
+            "Một gene chi phối nhiều kiểu hình",
+            "Một gene chi phối tạo nên nhiều tRNA khác nhau",
+            "Một gene chi phối tạo nên nhiều sản phẩm có năng suất và chất lượng"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-27",
+          "num": "Câu 27",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng; Gene nằm trên vùng không tương đồng của nhiễm sắc thể X. Kiểu gene của ruồi mắt trắng có kí hiệu là:",
+          "options": [
+            "XAXa, XAY.",
+            "XAY, XaY.",
+            "XAXa, XaXa.",
+            "XaY, XaXa."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "sinh-28",
+          "num": "Câu 28",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Gene ngoài nhân được tìm thấy ở:",
+          "options": [
+            "Ti thể, lục lạp và DNA vi khuẩn",
+            "Ti thể, lục lạp",
+            "Ti thể, trung thể và nhân tế bào",
+            "Ti thể, lục lạp và ribosome"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "sinh-29",
+          "num": "Câu 29",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Phép lai nào trong các phép lai sau đây đã giúp Correns phát hiện ra sự di truyền ngoài nhiễm sắc thể (di truyền ngoài nhân)?",
+          "options": [
+            "Lai phân tích.",
+            "Lai thuận nghịch.",
+            "Lai tế bào.",
+            "Lai cận huyết."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "sinh-30",
+          "num": "Câu 30",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Đặc điểm nào sau đây thể hiện quy luật di truyền của gene ngoài nhân?",
+          "options": [
+            "Mẹ di truyền tính trạng cho con trai",
+            "Bố di truyền tính trạng cho con gái",
+            "Tính trạng biểu hiện chủ yếu ở nam giới",
+            "Tính trạng luôn di truyền theo dòng mẹ"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "sinh-31",
+          "num": "Câu 31",
+          "section": "Phần I. Trắc nghiệm nhiều lựa chọn",
+          "type": "mcq",
+          "stem": "Mối quan hệ giữa gene và tính trạng được biểu hiện qua sơ đồ:",
+          "options": [
+            "Gene (ADN) → tRNA → Polypeptide → Protein → Tính trạng.",
+            "Gene (ADN) → mRNA → tRNA → Protein → Tính trạng.",
+            "Gene (ADN) → mRNA → Polypeptide → Protein → Tính trạng.",
+            "Gene (ADN) → mRNA → tRNA → Polypeptide → Tính trạng."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "sinh-32",
+          "num": "Câu 1",
+          "section": "Phần II. Trắc nghiệm Đúng/Sai",
+          "type": "tf",
+          "stem": "Cho các đặc điểm chung có cả ở 3 loại RNA",
+          "items": [
+            {
+              "label": "a)",
+              "text": "Được cấu tạo bởi một mạch polyribonucleotide.",
+              "answer": true
+            },
+            {
+              "label": "b)",
+              "text": "Đơn phân là adenine, thymine, Guaninee, cytosine.",
+              "answer": false
+            },
+            {
+              "label": "c)",
+              "text": "Cấu tạo theo nguyên tắc đa phân.",
+              "answer": true
+            },
+            {
+              "label": "d)",
+              "text": "Trong cấu tạo có uracil mà không có thymine.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "sinh-33",
+          "num": "Câu 2",
+          "section": "Phần II. Trắc nghiệm Đúng/Sai",
+          "type": "tf",
+          "stem": "Có bao nhiêu nhận xét sau đây đúng về quá trình phiên mã ở sinh vật nhân thực?",
+          "items": [
+            {
+              "label": "a)",
+              "text": "Diễn ra theo nguyên tắc bán bảo tồn.",
+              "answer": false
+            },
+            {
+              "label": "b)",
+              "text": "Enzyme tham gia vào quá trình này là enzyme RNA polimerase.",
+              "answer": true
+            },
+            {
+              "label": "c)",
+              "text": "Diễn ra chủ yếu trong nhân của tế bào",
+              "answer": true
+            },
+            {
+              "label": "d)",
+              "text": "Quá trình diễn ra theo nguyên tắc bổ sung ( A-U, G-C).",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "sinh-34",
+          "num": "Câu 3",
+          "section": "Phần II. Trắc nghiệm Đúng/Sai",
+          "type": "tf",
+          "stem": "Cho các nhận xét sau về mã di truyền:",
+          "items": [
+            {
+              "label": "a)",
+              "text": "Số loại amino acid nhiều hơn số bộ ba mã hóa.",
+              "answer": false
+            },
+            {
+              "label": "b)",
+              "text": "Mỗi bộ ba chỉ mã hóa cho một loại amino acid (trừ các bộ ba kết thúc).",
+              "answer": true
+            },
+            {
+              "label": "c)",
+              "text": "Có một bộ ba mở đầu và ba bộ ba kết thúc.",
+              "answer": true
+            },
+            {
+              "label": "d)",
+              "text": "Có thể đọc mã di truyền ở bất cứ điểm nào trên mRNA chỉ cần theo chiều 5' – 3'.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "sinh-35",
+          "num": "Câu 4",
+          "section": "Phần II. Trắc nghiệm Đúng/Sai",
+          "type": "tf",
+          "stem": "Trong cơ chế điều hòa sinh tổng hợp protein ở vi khuẩn E.coli, khi môi trường có lactose (có chất cảm ứng) thì diễn ra các sự kiện nào?",
+          "items": [
+            {
+              "label": "a)",
+              "text": "Gene điều hòa chỉ huy tổng hợp một loại protein ức chế",
+              "answer": true
+            },
+            {
+              "label": "b)",
+              "text": "Chất cảm ứng kết hợp với protein ức chế, làm vô hiệu hóa chất ức chế.",
+              "answer": true
+            },
+            {
+              "label": "c)",
+              "text": "Quá trình phiên mã của các gene cấu trúc bị ức chế, không tổng hợp được mRNA.",
+              "answer": false
+            },
+            {
+              "label": "d)",
+              "text": "Vùng vận hành được khởi động, các gene cấu trúc hoạt động tổng hợp mRNA, từ đó tổng hợp các chuỗi pôlipeptit.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "sinh-36",
+          "num": "Câu 5",
+          "section": "Phần II. Trắc nghiệm Đúng/Sai",
+          "type": "tf",
+          "stem": "Những thành tựu nào là thành tựu của công nghệ gen?",
+          "items": [
+            {
+              "label": "a)",
+              "text": "Tạo giống bông kháng lại sâu",
+              "answer": true
+            },
+            {
+              "label": "b)",
+              "text": "Sản xuất các loại thuốc trừ sâu hóa học diệt trừ sâu bọ gây hại",
+              "answer": false
+            },
+            {
+              "label": "c)",
+              "text": "Giống cà chua có gen sản sinh etilen bất hoạt",
+              "answer": true
+            },
+            {
+              "label": "d)",
+              "text": "Cừu đôly",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "sinh-37",
+          "num": "Câu 1",
+          "section": "Phần III. Trả lời ngắn",
+          "type": "short",
+          "stem": "Ở ruồi giấm, bộ nhiễm sắc thể lưỡng bội 2n= 8. Số nhóm gene liên kết của loài này là",
+          "answer": "4",
+          "solution": "Bộ NST 2n = 8 ⇒ số nhóm gene liên kết bằng số NST trong bộ đơn bội n = 4."
+        },
+        {
+          "id": "sinh-38",
+          "num": "Câu 2",
+          "section": "Phần III. Trả lời ngắn",
+          "type": "short",
+          "stem": "Trong các mức cấu trúc siêu hiển vi của nhiễm sắc thể điển hình ở sinh vật nhân thực, Sợi nhiễm sắc có đường kính bao nhiêu nm?",
+          "answer": "30",
+          "solution": "Trong cấu trúc siêu hiển vi của NST: sợi cơ bản 10 nm, sợi nhiễm sắc 30 nm, sợi siêu xoắn 300 nm ⇒ 30 nm."
+        },
+        {
+          "id": "sinh-39",
+          "num": "Câu 3",
+          "section": "Phần III. Trả lời ngắn",
+          "type": "short",
+          "stem": "Một loài sinh vật có bộ NST 2n = 18. Theo lí thuyết, thể tam bội phát sinh từ loài này có số lượng NST trong tế bào sinh dưỡng là",
+          "answer": "27",
+          "solution": "Bộ NST 2n = 18 ⇒ n = 9. Thể tam bội có bộ NST 3n = 3 × 9 = 27."
+        },
+        {
+          "id": "sinh-40",
+          "num": "Câu 4",
+          "section": "Phần III. Trả lời ngắn",
+          "type": "short",
+          "stem": "Theo lí thuyết, phép lai Aa × aa  cho đời con có bao nhiêu loại kiểu gene?",
+          "answer": "2",
+          "solution": "Phép lai Aa × aa cho đời con: 1/2 Aa : 1/2 aa ⇒ 2 loại kiểu gene."
+        },
+        {
+          "id": "sinh-41",
+          "num": "Câu 5",
+          "section": "Phần III. Trả lời ngắn",
+          "type": "short",
+          "stem": "Cho các thành tựu sau:\nI. Tạo giống bông kháng sâu bệnh bằng cách chuyển gene trừ sâu từ vi khuẩn vào cây bông.\nII.Tạo ra giống lúa “gạo vàng” có khả năng tổng hợp β - carotene.\nIII. Tạo giống dâu tằm tam bội có năng suất lá cao.\nIV.Tạo cây pomato - cấy lai giữa khoai tây và cà chua.\nCó bao nhiêu thành tựu được tạo ra nhờ công nghệ gene?",
+          "answer": "2",
+          "solution": "Các thành tựu của công nghệ gene là I và II (III là đột biến đa bội, IV là lai tế bào sinh dưỡng) ⇒ 2 thành tựu."
+        },
+        {
+          "id": "sinh-42",
+          "num": "Câu 6",
+          "section": "Phần III. Trả lời ngắn",
+          "type": "short",
+          "stem": "Cho các biện pháp sau:\n(1) Đưa thêm một gen lạ vào hệ gen;\n(2) Làm biến đổi một gen đã có sẵn trong hệ gen;\n(3) Gây đột biến đa bội ở cây trồng;\n(4) Cấy truyền phôi ở động vật;\n(5) Loại bỏ hoặc làm bất hoạt 1 gen trong hệ gen\nCó bao nhiêu biên pháp có thể tạo ra sinh vật biến đối gen?",
+          "answer": "3",
+          "solution": "3 biện pháp tạo sinh vật biến đổi gene: (1) Đưa thêm gene lạ, (2) Làm biến đổi gene có sẵn, (5) Loại bỏ hoặc làm bất hoạt gene ⇒ 3 biện pháp."
+        },
+        {
+          "id": "sinh-43",
+          "num": "Câu 7",
+          "section": "Phần III. Trả lời ngắn",
+          "type": "short",
+          "stem": "Một codon trên mRNA gồm mấy nucleoitide?",
+          "answer": "3",
+          "solution": "Mỗi bộ ba mã hóa (codon) trên mRNA gồm 3 nucleotide kế tiếp nhau ⇒ 3."
+        },
+        {
+          "id": "sinh-44",
+          "num": "Câu 8",
+          "section": "Phần III. Trả lời ngắn",
+          "type": "short",
+          "stem": "Loại đột biến điểm thay thế một cặp A - T bằng một cặp G - C xảy ra làm tăng bao nhiêu liên kết hydrogen của gene?",
+          "answer": "1",
+          "solution": "Cặp A – T có 2 liên kết hydrogen, cặp G – C có 3 liên kết hydrogen ⇒ thay 1 cặp A – T bằng 1 cặp G – C làm tăng 1 liên kết hydrogen."
         }
       ]
     }
