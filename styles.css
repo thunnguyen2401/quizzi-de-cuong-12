@@ -913,16 +913,86 @@ body {
 /* ==================== STUDY SHEET ==================== */
 .study-toolbar {
   display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 22px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  padding: 18px 20px;
+  border-radius: 18px;
+}
+.study-top-row {
+  display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
-  margin-bottom: 20px;
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  padding: 16px 20px;
-  border-radius: 18px;
 }
-.study-toolbar h2 { font-size: 1.25rem; margin-right: auto; }
+.study-top-row h2 { font-size: 1.25rem; margin-right: auto; }
+.study-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.study-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.14s, background 0.15s, color 0.15s, border-color 0.15s;
+}
+.study-tab:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  transform: translateY(-1px);
+}
+.study-tab.active {
+  background: var(--tab-grad, linear-gradient(135deg, #9333ea, #ec4899));
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+.study-tab .tab-cnt {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.25);
+  font-size: 0.78rem;
+}
+.study-group-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 16px;
+  background: var(--grp-grad, linear-gradient(135deg, #9333ea, #ec4899));
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.12rem;
+  margin-top: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+}
+.study-group-banner span.grp-count {
+  font-size: 0.85rem;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.24);
+}
+.study-section-divider {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  padding: 6px 4px 2px;
+  border-bottom: 1px dashed rgba(34, 211, 238, 0.3);
+  margin-top: 6px;
+}
 .study-controls {
   display: flex;
   flex-wrap: wrap;
@@ -931,7 +1001,7 @@ body {
   width: 100%;
 }
 .study-controls .text-input { flex: 1; min-width: 200px; }
-.select-input.compact { width: auto; min-width: 170px; }
+.select-input.compact { width: auto; min-width: 210px; }
 .study-opt {
   padding: 5px 10px;
   border-radius: 8px;

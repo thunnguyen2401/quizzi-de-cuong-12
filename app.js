@@ -871,82 +871,166 @@
   }
 
   // ==================== STUDY SHEET VIEW ====================
+  let studySubjectId = "all";
+
   function openStudySheet(subjectId) {
-    const sel = document.getElementById("study-subject-select");
-    sel.innerHTML = `<option value="all">Tất cả ${DATA.subjects.length} môn (${DATA.totalQuestions} câu)</option>`;
-    DATA.subjects.forEach((s) => {
-      const opt = document.createElement("option");
-      opt.value = s.id;
-      opt.textContent = `${s.icon} ${s.name} (${s.questions.length} câu)`;
-      sel.appendChild(opt);
-    });
-    sel.value = subjectId || "all";
+    studySubjectId = subjectId || "all";
     document.getElementById("study-search").value = "";
     document.getElementById("study-hide-ans").checked = false;
     document.getElementById("study-list").classList.remove("hide-answers");
+    renderStudyTabs();
+    populateStudySections();
     renderStudyList();
     showView("study");
   }
 
+  function renderStudyTabs() {
+    const tabsEl = document.getElementById("study-subject-tabs");
+    tabsEl.innerHTML = "";
+
+    const allBtn = document.createElement("button");
+    allBtn.className = `study-tab${studySubjectId === "all" ? " active" : ""}`;
+    allBtn.style.setProperty("--tab-grad", "linear-gradient(135deg, #9333ea, #ec4899)");
+    allBtn.innerHTML = `📚 Tất cả <span class="tab-cnt">${DATA.totalQuestions}</span>`;
+    allBtn.addEventListener("click", () => {
+      studySubjectId = "all";
+      renderStudyTabs();
+      populateStudySections();
+      renderStudyList();
+    });
+    tabsEl.appendChild(allBtn);
+
+    DATA.subjects.forEach((s) => {
+      const btn = document.createElement("button");
+      btn.className = `study-tab${studySubjectId === s.id ? " active" : ""}`;
+      btn.style.setProperty("--tab-grad", s.gradient);
+      btn.innerHTML = `${s.icon} ${escapeHtml(s.shortName)} <span class="tab-cnt">${s.questions.length}</span>`;
+      btn.addEventListener("click", () => {
+        studySubjectId = s.id;
+        renderStudyTabs();
+        populateStudySections();
+        renderStudyList();
+      });
+      tabsEl.appendChild(btn);
+    });
+  }
+
+  function populateStudySections() {
+    const secSel = document.getElementById("study-section-select");
+    secSel.innerHTML = `<option value="all">Tất cả các phần / chương</option>`;
+    if (studySubjectId === "all") {
+      secSel.classList.add("hidden");
+      return;
+    }
+    secSel.classList.remove("hidden");
+    const subj = getSubject(studySubjectId);
+    subj.sections.forEach((sec) => {
+      const cnt = subj.questions.filter((q) => q.section === sec).length;
+      if (cnt > 0) {
+        const opt = document.createElement("option");
+        opt.value = sec;
+        opt.textContent = `${sec} (${cnt} câu)`;
+        secSel.appendChild(opt);
+      }
+    });
+  }
+
+  function renderStudyCard(q) {
+    const card = document.createElement("div");
+    card.className = "study-item";
+    let body = `
+      <div style="font-size:0.8rem;color:#c2b6d6;margin-bottom:6px;">${escapeHtml(q.subjectName || "")} • ${escapeHtml(q.section || "")}</div>
+      <div style="font-weight:700;font-size:1.03rem;white-space:pre-line;">${escapeHtml(q.num)}. ${escapeHtml(q.stem || "")}</div>
+    `;
+    if (q.quote) body += `<blockquote class="q-quote" style="margin-top:8px;">${escapeHtml(q.quote)}</blockquote>`;
+    if (q.source) body += `<div class="q-source">${escapeHtml(q.source)}</div>`;
+    if (q.image) {
+      body += `<div class="q-image-wrap"><img src="${q.image}" alt="Hình minh họa" loading="lazy" onclick="window.__openLightbox('${q.image}')" /></div>`;
+    }
+    if (q.table) body += `<div class="q-table-wrap">${renderTableHTML(q.table)}</div>`;
+    if (q.note) body += `<div class="q-note">${escapeHtml(q.note)}</div>`;
+
+    if (q.type === "mcq") {
+      body += q.options
+        .map(
+          (o, i) =>
+            `<div class="study-opt${i === q.correctIndex ? " is-red" : ""}">${LABELS[i]}. ${escapeHtml(o)}</div>`
+        )
+        .join("");
+      if (q.solution) {
+        body += `<div class="study-ans-reveal ans-red" style="margin-top:8px;font-size:0.93rem;">Lời giải: ${escapeHtml(q.solution)}</div>`;
+      }
+    } else if (q.type === "tf") {
+      body += q.items
+        .map(
+          (it) =>
+            `<div class="study-opt"><b>${escapeHtml(it.label)}</b> ${escapeHtml(it.text)} <span class="study-ans-reveal ans-red">→ ${it.answer ? "Đúng" : "Sai"}</span></div>`
+        )
+        .join("");
+    } else {
+      body += `<div class="study-ans-reveal ans-red" style="margin-top:10px;font-size:0.96rem;">Đáp án / Lời giải: ${escapeHtml(q.solution || q.answer)}</div>`;
+    }
+
+    card.innerHTML = body;
+    return card;
+  }
+
   function renderStudyList() {
-    const sid = document.getElementById("study-subject-select").value;
     const kw = document.getElementById("study-search").value.trim().toLowerCase();
+    const secFilter = document.getElementById("study-section-select").value;
     const listEl = document.getElementById("study-list");
     listEl.innerHTML = "";
 
-    let pool = sid === "all" ? getAllQuestions() : getSubject(sid).questions.map((q) => ({ ...q, subjectName: getSubject(sid).shortName }));
-    if (kw) {
-      pool = pool.filter((q) => {
-        const hay = [q.num, q.section, q.stem, q.quote, q.note, ...(q.options || []), ...(q.items || []).map((i) => i.text), q.answer, q.solution]
-          .filter(Boolean)
-          .join(" ")
-          .toLowerCase();
-        return hay.includes(kw);
+    const targetSubjects = studySubjectId === "all" ? DATA.subjects : [getSubject(studySubjectId)];
+    const frag = document.createDocumentFragment();
+    let totalShown = 0;
+
+    targetSubjects.forEach((subj) => {
+      let pool = subj.questions.map((q) => ({ ...q, subjectName: subj.shortName }));
+      if (studySubjectId !== "all" && secFilter !== "all") {
+        pool = pool.filter((q) => q.section === secFilter);
+      }
+      if (kw) {
+        pool = pool.filter((q) => {
+          const hay = [q.num, q.section, q.stem, q.quote, q.note, ...(q.options || []), ...(q.items || []).map((i) => i.text), q.answer, q.solution]
+            .filter(Boolean)
+            .join(" ")
+            .toLowerCase();
+          return hay.includes(kw);
+        });
+      }
+      if (!pool.length) return;
+      totalShown += pool.length;
+
+      // Always render clear Subject Header banner
+      const banner = document.createElement("div");
+      banner.className = "study-group-banner";
+      banner.style.setProperty("--grp-grad", subj.gradient);
+      banner.innerHTML = `<span>${subj.icon} ${escapeHtml(subj.name)}</span><span class="grp-count">${pool.length} câu</span>`;
+      frag.appendChild(banner);
+
+      let lastSec = null;
+      pool.forEach((q) => {
+        if (q.section && q.section !== lastSec) {
+          lastSec = q.section;
+          const divSec = document.createElement("div");
+          divSec.className = "study-section-divider";
+          divSec.textContent = `📂 ${q.section}`;
+          frag.appendChild(divSec);
+        }
+        frag.appendChild(renderStudyCard(q));
       });
+    });
+
+    if (totalShown === 0) {
+      const empty = document.createElement("div");
+      empty.style.cssText = "text-align:center;color:#c2b6d6;padding:32px;";
+      empty.textContent = "Không tìm thấy câu hỏi nào khớp với từ khóa.";
+      frag.appendChild(empty);
     }
 
-    document.getElementById("study-title").textContent = `Xem Đề & Đáp Án Đỏ (${pool.length} câu)`;
-
-    const frag = document.createDocumentFragment();
-    pool.forEach((q) => {
-      const card = document.createElement("div");
-      card.className = "study-item";
-      let body = `
-        <div style="font-size:0.8rem;color:#c2b6d6;margin-bottom:6px;">${escapeHtml(q.subjectName || "")} • ${escapeHtml(q.section || "")}</div>
-        <div style="font-weight:700;font-size:1.03rem;white-space:pre-line;">${escapeHtml(q.num)}. ${escapeHtml(q.stem || "")}</div>
-      `;
-      if (q.quote) body += `<blockquote class="q-quote" style="margin-top:8px;">${escapeHtml(q.quote)}</blockquote>`;
-      if (q.source) body += `<div class="q-source">${escapeHtml(q.source)}</div>`;
-      if (q.image) {
-        body += `<div class="q-image-wrap"><img src="${q.image}" alt="Hình minh họa" loading="lazy" onclick="window.__openLightbox('${q.image}')" /></div>`;
-      }
-      if (q.table) body += `<div class="q-table-wrap">${renderTableHTML(q.table)}</div>`;
-      if (q.note) body += `<div class="q-note">${escapeHtml(q.note)}</div>`;
-
-      if (q.type === "mcq") {
-        body += q.options
-          .map(
-            (o, i) =>
-              `<div class="study-opt${i === q.correctIndex ? " is-red" : ""}">${LABELS[i]}. ${escapeHtml(o)}</div>`
-          )
-          .join("");
-        if (q.solution) {
-          body += `<div class="study-ans-reveal ans-red" style="margin-top:8px;font-size:0.93rem;">Lời giải: ${escapeHtml(q.solution)}</div>`;
-        }
-      } else if (q.type === "tf") {
-        body += q.items
-          .map(
-            (it) =>
-              `<div class="study-opt"><b>${escapeHtml(it.label)}</b> ${escapeHtml(it.text)} <span class="study-ans-reveal ans-red">→ ${it.answer ? "Đúng" : "Sai"}</span></div>`
-          )
-          .join("");
-      } else {
-        body += `<div class="study-ans-reveal ans-red" style="margin-top:10px;font-size:0.96rem;">Đáp án / Lời giải: ${escapeHtml(q.solution || q.answer)}</div>`;
-      }
-
-      card.innerHTML = body;
-      frag.appendChild(card);
-    });
+    const subjLabel = studySubjectId === "all" ? "Tất cả 5 môn" : getSubject(studySubjectId).name;
+    document.getElementById("study-title").textContent = `Xem Đề & Đáp Án Đỏ — ${subjLabel} (${totalShown} câu)`;
     listEl.appendChild(frag);
   }
 
@@ -1089,7 +1173,7 @@
     renderHome();
     showView("home");
   });
-  document.getElementById("study-subject-select").addEventListener("change", renderStudyList);
+  document.getElementById("study-section-select").addEventListener("change", renderStudyList);
   document.getElementById("study-search").addEventListener("input", renderStudyList);
   document.getElementById("study-hide-ans").addEventListener("change", (e) => {
     document.getElementById("study-list").classList.toggle("hide-answers", e.target.checked);

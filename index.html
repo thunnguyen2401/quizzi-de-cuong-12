@@ -244,15 +244,18 @@
     <!-- ==================== VIEW 5: STUDY SHEET (XEM ĐỀ & ĐÁP ÁN ĐỎ) ==================== -->
     <section id="view-study" class="view">
       <div class="study-toolbar">
-        <button id="btn-study-back" class="btn btn-ghost btn-sm">← Quay lại</button>
-        <h2 id="study-title">Xem Đề & Đáp Án Đỏ</h2>
-        <div class="study-controls">
-          <input type="search" id="study-search" class="text-input" placeholder="🔍 Tìm từ khóa câu hỏi..." />
-          <select id="study-subject-select" class="select-input compact"></select>
+        <div class="study-top-row">
+          <button id="btn-study-back" class="btn btn-ghost btn-sm">← Quay lại</button>
+          <h2 id="study-title">Xem Đề & Đáp Án Đỏ</h2>
           <label class="toggle-item compact">
             <input type="checkbox" id="study-hide-ans" />
             <span>Ẩn đáp án (tự nhẩm)</span>
           </label>
+        </div>
+        <div id="study-subject-tabs" class="study-tabs"></div>
+        <div class="study-controls">
+          <input type="search" id="study-search" class="text-input" placeholder="🔍 Tìm từ khóa câu hỏi..." />
+          <select id="study-section-select" class="select-input compact"></select>
         </div>
       </div>
       <div id="study-list" class="study-list"></div>
