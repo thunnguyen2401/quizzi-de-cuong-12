@@ -1222,6 +1222,6 @@
     }
   });
 
-  // Init
+  // Init immediately so home cards always render first
   renderHome();
 })();
