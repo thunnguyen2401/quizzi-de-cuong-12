@@ -69,13 +69,30 @@
           </div>
 
           <div class="config-group">
-            <label for="filter-type">📝 Dạng câu hỏi</label>
-            <select id="filter-type" class="select-input">
-              <option value="all">Tất cả các dạng</option>
-              <option value="mcq">Trắc nghiệm nhiều lựa chọn (A/B/C/D)</option>
-              <option value="tf">Trắc nghiệm Đúng / Sai (4 ý)</option>
-              <option value="short">Trả lời ngắn / Tính toán</option>
-            </select>
+            <label>📝 Dạng câu hỏi <small class="label-hint">(chọn 1, 2 hoặc cả 3)</small></label>
+            <div id="filter-type-group" class="type-check-list">
+              <label class="type-pill">
+                <input type="checkbox" class="type-checkbox" value="mcq" checked />
+                <span class="type-pill-body">
+                  <span>Trắc nghiệm (A/B/C/D)</span>
+                  <b class="type-cnt" data-type="mcq">0</b>
+                </span>
+              </label>
+              <label class="type-pill">
+                <input type="checkbox" class="type-checkbox" value="tf" checked />
+                <span class="type-pill-body">
+                  <span>Đúng / Sai (4 ý)</span>
+                  <b class="type-cnt" data-type="tf">0</b>
+                </span>
+              </label>
+              <label class="type-pill">
+                <input type="checkbox" class="type-checkbox" value="short" checked />
+                <span class="type-pill-body">
+                  <span>Trả lời ngắn / Tính toán</span>
+                  <b class="type-cnt" data-type="short">0</b>
+                </span>
+              </label>
+            </div>
           </div>
 
           <div class="config-group">

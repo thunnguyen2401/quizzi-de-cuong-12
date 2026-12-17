@@ -310,15 +310,16 @@
       });
     }
 
-    document.getElementById("filter-type").value = "all";
+    document.querySelectorAll(".type-checkbox").forEach((cb) => {
+      cb.checked = true;
+    });
     document.getElementById("filter-count").value = "all";
     updateConfigMatchCount();
     showView("config");
   }
 
-  function getFilteredConfigQuestions() {
+  function getSectionFilteredPool() {
     const secVal = document.getElementById("filter-section").value;
-    const typeVal = document.getElementById("filter-type").value;
     let pool =
       currentSubjectId === "all"
         ? getAllQuestions()
@@ -336,13 +337,29 @@
         pool = pool.filter((q) => q.section === secVal);
       }
     }
-    if (typeVal !== "all") {
-      pool = pool.filter((q) => q.type === typeVal);
-    }
     return pool;
   }
 
+  function getSelectedTypes() {
+    return Array.from(document.querySelectorAll(".type-checkbox:checked")).map((cb) => cb.value);
+  }
+
+  function getFilteredConfigQuestions() {
+    const pool = getSectionFilteredPool();
+    const selectedTypes = new Set(getSelectedTypes());
+    if (selectedTypes.size === 0) return [];
+    return pool.filter((q) => selectedTypes.has(q.type));
+  }
+
   function updateConfigMatchCount() {
+    const secPool = getSectionFilteredPool();
+    ["mcq", "tf", "short"].forEach((t) => {
+      const cnt = secPool.filter((q) => q.type === t).length;
+      const badge = document.querySelector(`.type-cnt[data-type="${t}"]`);
+      if (badge) badge.textContent = cnt;
+      const pill = badge ? badge.closest(".type-pill") : null;
+      if (pill) pill.classList.toggle("is-empty", cnt === 0);
+    });
     const pool = getFilteredConfigQuestions();
     document.getElementById("config-match-count").textContent = pool.length;
     document.getElementById("btn-start-quiz").disabled = pool.length === 0;
@@ -1111,7 +1128,9 @@
     showView("home");
   });
   document.getElementById("filter-section").addEventListener("change", updateConfigMatchCount);
-  document.getElementById("filter-type").addEventListener("change", updateConfigMatchCount);
+  document.querySelectorAll(".type-checkbox").forEach((cb) => {
+    cb.addEventListener("change", updateConfigMatchCount);
+  });
 
   document.getElementById("btn-start-quiz").addEventListener("click", () => {
     const pool = getFilteredConfigQuestions();
