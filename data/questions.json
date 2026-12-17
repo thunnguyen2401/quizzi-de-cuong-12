@@ -4452,7 +4452,7 @@
             {
               "label": "b)",
               "text": "Giá trị sản xuất ngành nông nghiệp, lâm nghiệp, thủy sản luôn chiếm tỉ trọng thấp nhất.",
-              "answer": true
+              "answer": false
             },
             {
               "label": "c)",
